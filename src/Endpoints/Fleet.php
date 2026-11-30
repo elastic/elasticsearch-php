@@ -121,7 +121,7 @@ class Fleet extends AbstractEndpoint
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The index name to search.
-	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice, a comma-separated list (for example `tenant-a,tenant-b`), or the reserved token `_all` to search all slices.
+	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice or a comma-separated list (for example `tenant-a,tenant-b`). Omit the slice to search all slices.
 	 *     wait_for_checkpoints?: string|array<string>, // A comma separated list of checkpoints. When configured, the search API will only be executed on a shard after the relevant checkpoint has become visible for search. Defaults to an empty list which will cause Elasticsearch to immediately execute the search. (DEFAULT: Array)
 	 *     wait_for_checkpoints_timeout?: int|string, // The maximum time to wait for the checkpoints specified in `wait_for_checkpoints` to become visible for search. (DEFAULT: 30s)
 	 *     allow_partial_search_results?: bool, // If true, returns partial results if there are shard request timeouts or shard failures. If false, returns an error with no partial results. Defaults to the configured cluster setting `search.default_allow_partial_results`, which is true by default. (DEFAULT: 1)

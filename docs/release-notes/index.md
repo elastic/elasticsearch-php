@@ -20,6 +20,24 @@ To check for security updates, go to [Security announcements for the Elastic sta
 % ### Fixes [elasticsearch-php-client-next-fixes]
 % *
 
+## 9.6.0 [elasticsearch-php-client-960-release-notes]
+
+### Inference.decision (new API)
+
+- API: https://github.com/elastic/elasticsearch/blob/9.6/rest-api-spec/src/main/resources/rest-api-spec/api/inference.decision.json
+
+### Inference.documentExtraction (new API)
+
+- API: https://github.com/elastic/elasticsearch/blob/9.6/rest-api-spec/src/main/resources/rest-api-spec/api/inference.document_extraction.json
+
+### Security.putUserManagedServiceAccount (new API)
+
+- API: https://github.com/elastic/elasticsearch/blob/9.6/rest-api-spec/src/main/resources/rest-api-spec/api/security.put_user_managed_service_account.json
+
+### Security.deleteUserManagedServiceAccount (new API)
+
+- API: https://github.com/elastic/elasticsearch/blob/9.6/rest-api-spec/src/main/resources/rest-api-spec/api/security.delete_user_managed_service_account.json
+
 ## 9.5.0 [elasticsearch-php-client-950-release-notes]
 
 ### Fixes [elasticsearch-php-client-950-fixes]

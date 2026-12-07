@@ -20,7 +20,7 @@
     "ext-yaml": "*",
     "ext-zip": "*",
     "mockery/mockery": "^1.6",
-    "phpstan/phpstan": "^2.1",
+    "phpstan/phpstan": "^2.1 <2.4",
     "phpunit/phpunit": "^10.0",
     "symfony/finder": "^6.0",
     "nyholm/psr7": "^1.8",

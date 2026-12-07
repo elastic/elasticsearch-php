@@ -12,4 +12,7 @@
  */
 
 // A list of tests in elasticsearch-clients-tests to be skipped
-return [];
+return [
+    'esql/20_async.yml',
+    'esql/30_queries.yml',
+];

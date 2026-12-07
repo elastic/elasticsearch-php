@@ -1,3 +1,7 @@
+## Release 9.6.0
+
+- Updated the APIs to Elasticsearch [9.6.0](https://www.elastic.co/docs/release-notes/elasticsearch#elasticsearch-9.6.0-release-notes)
+
 ## Release 9.5.0
 
 - Fixed error messages for multiple unknown parameters passed to `ClientBuilder::fromConfig()` [#1595](https://github.com/elastic/elasticsearch-php/pull/1595)

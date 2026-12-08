@@ -178,7 +178,7 @@ trait ClientEndpointsTrait
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of indices to restrict the results
-	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice, a comma-separated list (for example `tenant-a,tenant-b`), or the reserved token `_all` to count across all slices.
+	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice or a comma-separated list (for example `tenant-a,tenant-b`). Required when any targeted index is slice-enabled. Indices without slices hold no document of any slice and count nothing.
 	 *     ignore_unavailable?: bool, // If `false`, the request returns an error if it targets a concrete (non-wildcarded) index, alias, or data stream that is missing, closed, or otherwise unavailable. If `true`, unavailable concrete targets are silently ignored.
 	 *     ignore_throttled?: bool, // If `true`, concrete, expanded, or aliased indices are ignored when frozen. (DEFAULT: 1)
 	 *     allow_no_indices?: bool, // A setting that does two separate checks on the index expression. If `false`, the request returns an error (1) if any wildcard expression (including `_all` and `*`) resolves to zero matching indices or (2) if the complete set of resolved indices, aliases or data streams is empty after all expressions are evaluated. If `true`, index expressions that resolve to no indices are allowed and the request returns an empty result. (DEFAULT: 1)
@@ -350,7 +350,7 @@ trait ClientEndpointsTrait
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma-separated list of index names to search; use `_all` or empty string to perform the operation on all indices
-	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice, a comma-separated list (for example `tenant-a,tenant-b`), or the reserved token `_all` to delete across all slices.
+	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice or a comma-separated list (for example `tenant-a,tenant-b`). Required when any targeted index is slice-enabled. Indices without slices hold no document of any slice and delete nothing.
 	 *     analyzer?: string, // Analyzer to use for the query string. This parameter can be used only when the `q` query string parameter is specified.
 	 *     analyze_wildcard?: bool, // If `true`, wildcard and prefix queries are analyzed. This parameter can be used only when the `q` query string parameter is specified.
 	 *     default_operator?: string, // The default operator for query string query: `and` or `or`. This parameter can be used only when the `q` query string parameter is specified. (DEFAULT: or)
@@ -1862,7 +1862,7 @@ trait ClientEndpointsTrait
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names to search; use `_all` or empty string to perform the operation on all indices
-	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice, a comma-separated list (for example `tenant-a,tenant-b`), or the reserved token `_all` to search all slices.
+	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice or a comma-separated list (for example `tenant-a,tenant-b`). Required when any targeted index is slice-enabled. Indices without slices hold no document of any slice and return nothing.
 	 *     analyzer?: string, // The analyzer to use for the query string. This parameter can be used only when the `q` query string parameter is specified.
 	 *     analyze_wildcard?: bool, // If `true`, wildcard and prefix queries are analyzed. This parameter can be used only when the `q` query string parameter is specified.
 	 *     ccs_minimize_roundtrips?: bool, // If `true`, network round-trips between the coordinating node and the remote clusters are minimized when running cross-cluster search (CCS) requests. (DEFAULT: 1)
@@ -2054,7 +2054,7 @@ trait ClientEndpointsTrait
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names to search; use `_all` or empty string to perform the operation on all indices
-	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice, a comma-separated list (for example `tenant-a,tenant-b`), or the reserved token `_all` to search all slices.
+	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice or a comma-separated list (for example `tenant-a,tenant-b`). Required when any targeted index is slice-enabled. Indices without slices hold no document of any slice and return nothing.
 	 *     ignore_unavailable?: bool, // If `false`, the request returns an error if it targets a concrete (non-wildcarded) index, alias, or data stream that is missing, closed, or otherwise unavailable. If `true`, unavailable concrete targets are silently ignored.
 	 *     ignore_throttled?: bool, // If `true`, specified concrete, expanded, or aliased indices are not included in the response when throttled. (DEFAULT: 1)
 	 *     allow_no_indices?: bool, // A setting that does two separate checks on the index expression. If `false`, the request returns an error (1) if any wildcard expression (including `_all` and `*`) resolves to zero matching indices or (2) if the complete set of resolved indices, aliases or data streams is empty after all expressions are evaluated. If `true`, index expressions that resolve to no indices are allowed and the request returns an empty result. (DEFAULT: 1)
@@ -2280,7 +2280,7 @@ trait ClientEndpointsTrait
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma-separated list of index names to search; use `_all` or empty string to perform the operation on all indices
-	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice, a comma-separated list (for example `tenant-a,tenant-b`), or the reserved token `_all` to update across all slices.
+	 *     _slice?: string|array<string>, // Slice identifier(s) for a slice-enabled index (`index.slice.enabled=true`). A single slice or a comma-separated list (for example `tenant-a,tenant-b`). Required when any targeted index is slice-enabled. Indices without slices hold no document of any slice and update nothing.
 	 *     analyzer?: string, // The analyzer to use for the query string. This parameter can be used only when the `q` query string parameter is specified.
 	 *     analyze_wildcard?: bool, // If `true`, wildcard and prefix queries are analyzed. This parameter can be used only when the `q` query string parameter is specified.
 	 *     default_operator?: string, // The default operator for query string query: `and` or `or`. This parameter can be used only when the `q` query string parameter is specified. (DEFAULT: or)

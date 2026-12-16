@@ -17,6 +17,7 @@ namespace Elastic\Elasticsearch\Traits;
 use Elastic\Elasticsearch\Client;
 use Elastic\Elasticsearch\ClientInterface;
 use Elastic\Elasticsearch\Exception\ContentTypeException;
+use Elastic\Elasticsearch\Exception\InvalidArgumentException;
 use Elastic\Elasticsearch\Exception\MissingParameterException;
 use Elastic\Transport\OpenTelemetry;
 use Elastic\Transport\Serializer\JsonSerializer;
@@ -79,10 +80,19 @@ trait EndpointTrait
      * Encode a value for a valid URL
      * 
      * @param mixed $value
+     * @throws InvalidArgumentException
      */
     protected function encode($value): string
     {
-        return rawurlencode($this->convertValue($value));
+        $value = $this->convertValue($value);
+        // HTTP clients collapse these segments, e.g. DELETE /my-index/_doc/.. becomes DELETE /my-index/
+        if ($value === '' || $value === '.' || $value === '..') {
+            throw new InvalidArgumentException(sprintf(
+                'The value "%s" is not allowed as URL path parameter',
+                $value
+            ));
+        }
+        return rawurlencode($value);
     }
 
     /**

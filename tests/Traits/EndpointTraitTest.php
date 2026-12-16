@@ -17,6 +17,7 @@ namespace Elastic\Elasticsearch\Tests\Traits;
 use Elastic\Elasticsearch\Client;
 use Elastic\Elasticsearch\ClientInterface;
 use Elastic\Elasticsearch\Exception\ContentTypeException;
+use Elastic\Elasticsearch\Exception\InvalidArgumentException;
 use Elastic\Elasticsearch\Exception\MissingParameterException;
 use Elastic\Elasticsearch\Traits\EndpointTrait;
 use Elastic\Transport\TransportBuilder;
@@ -48,6 +49,26 @@ class EndpointTraitTest extends TestCase
     {
         $result = $this->addQueryString($url, $params, $keys);
         $this->assertEquals($expected, $result);
+    }
+
+    public static function getInvalidPathValues(): array
+    {
+        return [['.'], ['..'], [''], [['..']]];
+    }
+
+    /**
+     * @dataProvider getInvalidPathValues
+     */
+    public function testEncodeRejectsPathCollapsingValues($value)
+    {
+        $this->expectException(InvalidArgumentException::class);
+        $this->encode($value);
+    }
+
+    public function testEncodeAllowsValuesContainingDots()
+    {
+        $this->assertEquals('my.doc.id', $this->encode('my.doc.id'));
+        $this->assertEquals('...', $this->encode('...'));
     }
 
     public static function getBodySerialized(): array

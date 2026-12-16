@@ -4,5 +4,5 @@ parameters:
         - src
     reportUnmatchedIgnoredErrors: false
     ignoreErrors:
-        - '#Offset ''body'' on array\{\}\|array\{#'
+        - '#Offset ''body'' on array\{.*\} on left side of \?\? does not exist#'
         - '#Access to an undefined property Elastic\\Elasticsearch\\Client::\$client.#'

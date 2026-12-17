@@ -1,3 +1,7 @@
+## Release 8.19.1
+
+- Fixed path parameter validation: `.`, `..` and empty values are now rejected with an `InvalidArgumentException` [#1650](https://github.com/elastic/elasticsearch-php/pull/1650)
+
 ## Release 8.19.0
 
 - Updated the APIs to Elasticsearch [8.19.0](https://www.elastic.co/guide/en/elasticsearch/reference/current/release-notes-8.19.0.html)

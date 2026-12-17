@@ -1,3 +1,7 @@
+## Release 9.6.1
+
+- Fixed path parameter validation: `.`, `..` and empty values are now rejected with an `InvalidArgumentException` [#1649](https://github.com/elastic/elasticsearch-php/pull/1649)
+
 ## Release 9.6.0
 
 - Updated the APIs to Elasticsearch [9.6.0](https://www.elastic.co/docs/release-notes/elasticsearch#elasticsearch-9.6.0-release-notes)

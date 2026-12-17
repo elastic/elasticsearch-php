@@ -20,6 +20,12 @@ To check for security updates, go to [Security announcements for the Elastic sta
 % ### Fixes [elasticsearch-php-client-next-fixes]
 % *
 
+## 9.6.1 [elasticsearch-php-client-961-release-notes]
+
+### Fixes [elasticsearch-php-client-961-fixes]
+
+- Reject `.`, `..` and empty URL path parameters with an `InvalidArgumentException` instead of silently sending a malformed request path. [#1649](https://github.com/elastic/elasticsearch-php/pull/1649)
+
 ## 9.6.0 [elasticsearch-php-client-960-release-notes]
 
 ### Inference.decision (new API)

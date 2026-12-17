@@ -61,7 +61,7 @@
     },
     "policy": {
       "advisories": {
-        "block": false
+        "ignore-id": ["PKSA-255c-td5d-vgjc"]
       }
     }
   }

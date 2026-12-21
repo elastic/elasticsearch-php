@@ -369,32 +369,32 @@ This experimental endpoint has been removed.
 ### Indices.cancelMigrateReindex (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/indices.cancel_migrate_reindex.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-cancel-migrate-reindex
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-cancel-migrate-reindex
 
 ### Indices.createFrom (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/indices.create_from.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-create-from
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-create-from
 
 ### Indices.getDataStreamMappings (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/indices.get_data_stream_mappings.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-stream-mappings
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-stream-mappings
 
 ### Indices.getMigrateReindexStatus (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/indices.get_migrate_reindex_status.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-migration
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/group/endpoint-migration
 
 ### Indices.migrateReindex (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/indices.migrate_reindex.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-migrate-reindex
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-migrate-reindex
 
 ### Indices.putDataStreamMappings (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/indices.put_data_stream_mappings.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-data-stream-mappings
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-data-stream-mappings
 
 ### Inference.chatCompletionUnified
 
@@ -415,7 +415,7 @@ This experimental endpoint has been removed.
 ### Inference.putAi21 (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/inference.put_ai21.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-ai21
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-ai21
 
 ### Inference.putAmazonbedrock
 
@@ -444,7 +444,7 @@ This experimental endpoint has been removed.
 ### Inference.putContextualai (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/inference.put_contextualai.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-contextualai
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-contextualai
 
 ### Inference.putDeepseek
 
@@ -477,7 +477,7 @@ This experimental endpoint has been removed.
 ### Inference.putLlama (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/inference.put_llama.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-llama
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-llama
 
 ### Inference.putMistral
 
@@ -514,12 +514,12 @@ This experimental endpoint has been removed.
 ### Project.tags (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/project.tags.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-project-tags
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-tags
 
 ### Security.getStats (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/security.get_stats.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-stats
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-stats
 
 ### Simulate.ingest
 
@@ -532,7 +532,7 @@ This experimental endpoint has been removed.
 ### Transform.setUpgradeMode (new API)
 
 - API: https://github.com/elastic/elasticsearch/blob/main/rest-api-spec/src/main/resources/rest-api-spec/api/transform.set_upgrade_mode.json
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-set-upgrade-mode
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-set-upgrade-mode
 
 
 ## 9.1.0 [elasticsearch-php-client-910-release-notes]
@@ -566,11 +566,11 @@ This release includes the following endpoint changes for [Elasticsearch 9.1.0](h
 
 ### Esql.getQuery (new EXPERIMENTAL API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-esql-get-query
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-esql-get-query
 
 ### Esql.listQueries  (new EXPERIMENTAL API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-esql-list-queries
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-esql-list-queries
 
 ### Esql.query
 
@@ -583,11 +583,11 @@ This release includes the following endpoint changes for [Elasticsearch 9.1.0](h
 
 ### Indices.getDataStreamOptions (new API, available on serverless)
 
-- Docuemntation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-indices-get-data-stream-options
+- Docuemntation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-indices-get-data-stream-options
 
 ### Indices.getDataStreamSettings (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-indices-get-data-stream-settings
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-indices-get-data-stream-settings
 
 ### Indices.getFieldMapping
 
@@ -595,11 +595,11 @@ This release includes the following endpoint changes for [Elasticsearch 9.1.0](h
 
 ### Indices.putDataStreamOptions (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-indices-put-data-stream-options
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-indices-put-data-stream-options
 
 ### Indices.putDataStreamSettings (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-indices-put-data-stream-settings
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-indices-put-data-stream-settings
 
 ### Indices.recovery
 
@@ -609,19 +609,19 @@ This release includes the following endpoint changes for [Elasticsearch 9.1.0](h
 
 ### Indices.removeBlock (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-indices-remove-block
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-indices-remove-block
 
 ### Inference.putAmazonsagemaker (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-inference-put-amazonsagemaker
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-inference-put-amazonsagemaker
 
 ### Inference.putCustom (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-inference-put-custom
+- Documentation: https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-inference-put-custom
 
 ### Inference.putDeepseek (new API, available on serverless)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-deepseek
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-deepseek
 
 ### Snapshot.get
 
@@ -633,7 +633,7 @@ This release includes the following endpoint changes for [Elasticsearch 9.1.0](h
 
 ### Snapshot.repositoryVerifyIntegrity (new EXPERIMENTAL API)
 
-- Documentation: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-verify-repository
+- Documentation: https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-verify-repository
 
 ### Streams.logsDisable (new API)
 

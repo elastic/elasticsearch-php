@@ -136,7 +136,7 @@ yield Bulk::update_action($document_updates, $id, $other_metadata = null);
 
 The `$document_updates` argument is an array with the desired updates to the
 document, formatted as required by the Bulk API
-[update action](https://www.elastic.co/docs/api/elasticsearch/operation/operation-bulk#operation-bulk-body-application-json-updateaction-object).
+[update action](https://www.elastic.co/docs/api/elasticsearch/operation/operation-bulk#req-variant-operationcontainer-update).
 The `$id` argument is the ID of the document to update. Any other attributes of
 the index action can be passed in the `$other_metadata` argument.
 

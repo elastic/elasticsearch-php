@@ -2132,7 +2132,7 @@ class Security extends AbstractEndpoint
 	 *     error_trace?: bool, // Include the stack trace of returned errors. (DEFAULT: false)
 	 *     source?: string, // The URL-encoded request definition. Useful for libraries that do not accept a request body for non-POST requests.
 	 *     filter_path?: string|array<string>, // A comma-separated list of filters used to reduce the response.
-	 *     body: string|array<mixed>, // (REQUIRED) The names of the roles the account is granted, whether it is enabled, and an optional free-text description. If body is a string must be a valid JSON.
+	 *     body: string|array<mixed>, // (REQUIRED) The names of the roles the account is granted, whether it is enabled, an optional free-text description, an optional full name, and optional initials. If body is a string must be a valid JSON.
 	 * } $params
 	 *
 	 * @throws MissingParameterException if a required parameter is missing

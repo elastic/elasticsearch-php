@@ -31,7 +31,7 @@ class TextStructure extends AbstractEndpoint
 	/**
 	 * Find the structure of a text field
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-text_structure
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-text_structure
 	 *
 	 * @param array{
 	 *     index?: string, // The name of the index that contains the analyzed field.
@@ -81,7 +81,7 @@ class TextStructure extends AbstractEndpoint
 	/**
 	 * Find the structure of text messages
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-text-structure-find-message-structure
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-text-structure-find-message-structure
 	 *
 	 * @param array{
 	 *     timeout?: int|string, // The maximum amount of time that the structure analysis can take. If the analysis is still running when the timeout expires, it will be stopped. (DEFAULT: 25s)
@@ -130,7 +130,7 @@ class TextStructure extends AbstractEndpoint
 	/**
 	 * Find the structure of a text file
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-text-structure-find-structure
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-text-structure-find-structure
 	 *
 	 * @param array{
 	 *     lines_to_sample?: int, // The number of lines to include in the structural analysis, starting from the beginning of the text. The minimum is 2. If the value of this parameter is greater than the number of lines in the text, the analysis proceeds (as long as there are at least two lines in the text) for all of the lines.  NOTE: The number of lines and the variation of the lines affects the speed of the analysis. For example, if you upload text where the first 1000 lines are all variations on the same message, the analysis will find more commonality than would be seen with a bigger sample. If possible, however, it is more efficient to upload sample text with more variety in the first 1000 lines than to request analysis of 100000 lines to achieve some variety. (DEFAULT: 1000)
@@ -183,7 +183,7 @@ class TextStructure extends AbstractEndpoint
 	/**
 	 * Test a Grok pattern
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-text-structure-test-grok-pattern
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-text-structure-test-grok-pattern
 	 *
 	 * @param array{
 	 *     ecs_compatibility?: string, // The mode of compatibility with ECS compliant Grok patterns. Use this parameter to specify whether to use ECS Grok patterns instead of legacy ones when the structure finder creates a Grok pattern. Valid values are `disabled` and `v1`. (DEFAULT: disabled)

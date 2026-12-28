@@ -31,7 +31,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Delete a query rule
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-delete-rule
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-delete-rule
 	 * @group serverless
 	 *
 	 * @param array{
@@ -71,7 +71,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Delete a query ruleset
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-delete-ruleset
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-delete-ruleset
 	 * @group serverless
 	 *
 	 * @param array{
@@ -110,7 +110,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Get a query rule
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-get-rule
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-get-rule
 	 * @group serverless
 	 *
 	 * @param array{
@@ -150,7 +150,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Get a query ruleset
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-get-ruleset
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-get-ruleset
 	 * @group serverless
 	 *
 	 * @param array{
@@ -189,7 +189,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Get all query rulesets
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-list-rulesets
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-list-rulesets
 	 * @group serverless
 	 *
 	 * @param array{
@@ -227,7 +227,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Create or update a query rule
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-put-rule
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-put-rule
 	 * @group serverless
 	 *
 	 * @param array{
@@ -269,7 +269,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Create or update a query ruleset
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-put-ruleset
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-put-ruleset
 	 * @group serverless
 	 *
 	 * @param array{
@@ -310,7 +310,7 @@ class QueryRules extends AbstractEndpoint
 	/**
 	 * Test a query ruleset
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-query-rules-test
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-query-rules-test
 	 * @group serverless
 	 *
 	 * @param array{

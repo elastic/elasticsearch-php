@@ -31,7 +31,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Activate a user profile
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-activate-user-profile
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-activate-user-profile
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -69,7 +69,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Authenticate a user
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-authenticate
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-authenticate
 	 * @group serverless
 	 *
 	 * @param array{
@@ -105,7 +105,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Bulk delete roles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-bulk-delete-role
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-bulk-delete-role
 	 *
 	 * @param array{
 	 *     refresh?: string, // If `true` (the default) then refresh the affected shards to make this operation visible to search, if `wait_for` then wait for a refresh to make this operation visible to search, if `false` then do nothing with refreshes.
@@ -144,7 +144,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Bulk create or update roles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-bulk-put-role
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-bulk-put-role
 	 *
 	 * @param array{
 	 *     refresh?: string, // If `true` (the default) then refresh the affected shards to make this operation visible to search, if `wait_for` then wait for a refresh to make this operation visible to search, if `false` then do nothing with refreshes.
@@ -183,7 +183,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Bulk update API keys
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-bulk-update-api-keys
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-bulk-update-api-keys
 	 * @group serverless
 	 *
 	 * @param array{
@@ -222,7 +222,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Change passwords
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-change-password
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-change-password
 	 *
 	 * @param array{
 	 *     username?: string, // The username of the user to change the password for
@@ -266,7 +266,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Clear the API key cache
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-clear-api-key-cache
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-clear-api-key-cache
 	 *
 	 * @param array{
 	 *     ids: string|array<string>, // (REQUIRED) A comma-separated list of IDs of API keys to clear from the cache
@@ -304,7 +304,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Clear the privileges cache
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-clear-cached-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-clear-cached-privileges
 	 *
 	 * @param array{
 	 *     application: string|array<string>, // (REQUIRED) A comma-separated list of application names
@@ -342,7 +342,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Clear the user cache
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-clear-cached-realms
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-clear-cached-realms
 	 *
 	 * @param array{
 	 *     realms: string|array<string>, // (REQUIRED) Comma-separated list of realms to clear
@@ -381,7 +381,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Clear the roles cache
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-clear-cached-roles
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-clear-cached-roles
 	 *
 	 * @param array{
 	 *     name: string|array<string>, // (REQUIRED) Role name
@@ -419,7 +419,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Clear service account token caches
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-clear-cached-service-tokens
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-clear-cached-service-tokens
 	 *
 	 * @param array{
 	 *     namespace: string, // (REQUIRED) An identifier for the namespace
@@ -459,7 +459,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Clone an API key. Creates a new API key with the same role descriptors as an existing key, with a new name, id, and optional expiration and metadata.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-clone-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-clone-api-key
 	 *
 	 * @param array{
 	 *     refresh?: string, // If `true` (the default) then refresh the affected shards to make this operation visible to search, if `wait_for` then wait for a refresh to make this operation visible to search, if `false` then do nothing with refreshes.
@@ -498,7 +498,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create an API key
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-create-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-create-api-key
 	 * @group serverless
 	 *
 	 * @param array{
@@ -538,7 +538,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create a cross-cluster API key
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-create-cross-cluster-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-create-cross-cluster-api-key
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -576,7 +576,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create a service account token
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-create-service-token
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-create-service-token
 	 * @group serverless
 	 *
 	 * @param array{
@@ -622,7 +622,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delegate PKI authentication
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-delegate-pki
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delegate-pki
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -660,7 +660,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete application privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-delete-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-privileges
 	 *
 	 * @param array{
 	 *     application: string, // (REQUIRED) Application name
@@ -700,7 +700,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete roles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-delete-role
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-role
 	 * @group serverless
 	 *
 	 * @param array{
@@ -740,7 +740,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete role mappings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-delete-role-mapping
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-role-mapping
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) Role-mapping name
@@ -779,7 +779,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete service account tokens
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-delete-service-token
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-service-token
 	 * @group serverless
 	 *
 	 * @param array{
@@ -821,7 +821,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete users
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-delete-user
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-user
 	 *
 	 * @param array{
 	 *     username: string, // (REQUIRED) username
@@ -860,7 +860,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete a user-managed service account
 	 *
-	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-user-managed-service-account
 	 *
 	 * @param array{
 	 *     namespace: string, // (REQUIRED) An identifier for the namespace
@@ -901,7 +901,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Disable users
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-disable-user
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-disable-user
 	 *
 	 * @param array{
 	 *     username: string, // (REQUIRED) The username of the user to disable
@@ -940,7 +940,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Disable a user profile
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-disable-user-profile
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-disable-user-profile
 	 *
 	 * @param array{
 	 *     uid: string, // (REQUIRED) Unique identifier for the user profile
@@ -979,7 +979,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Enable users
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-enable-user
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-enable-user
 	 *
 	 * @param array{
 	 *     username: string, // (REQUIRED) The username of the user to enable
@@ -1018,7 +1018,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Enable a user profile
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-enable-user-profile
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-enable-user-profile
 	 *
 	 * @param array{
 	 *     uid: string, // (REQUIRED) An unique identifier of the user profile
@@ -1057,7 +1057,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Enroll Kibana
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-enroll-kibana
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-enroll-kibana
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1093,7 +1093,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Enroll a node
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-enroll-node
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-enroll-node
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1129,7 +1129,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get API key information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-api-key
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1173,7 +1173,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get builtin privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-builtin-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-builtin-privileges
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1209,7 +1209,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get application privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-privileges
 	 *
 	 * @param array{
 	 *     application?: string, // Application name
@@ -1253,7 +1253,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get roles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-role
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-role
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1295,7 +1295,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get role mappings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-role-mapping
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-role-mapping
 	 *
 	 * @param array{
 	 *     name?: string|array<string>, // A comma-separated list of role-mapping names
@@ -1335,7 +1335,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get service accounts
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-service-accounts
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-service-accounts
 	 *
 	 * @param array{
 	 *     namespace?: string, // An identifier for the namespace
@@ -1381,7 +1381,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get service account credentials
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-service-credentials
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-service-credentials
 	 *
 	 * @param array{
 	 *     namespace: string, // (REQUIRED) An identifier for the namespace
@@ -1420,7 +1420,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get security index settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-settings
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -1457,7 +1457,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get security statistics for all nodes
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-stats
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1493,7 +1493,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get a token
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-token
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-token
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1531,7 +1531,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get users
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-user
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-user
 	 *
 	 * @param array{
 	 *     username?: string|array<string>, // A comma-separated list of usernames
@@ -1572,7 +1572,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get user privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-user-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-user-privileges
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1607,7 +1607,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Get a user profile
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-get-user-profile
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-get-user-profile
 	 *
 	 * @param array{
 	 *     uid: string|array<string>, // (REQUIRED) A comma-separated list of unique identifier for user profiles
@@ -1646,7 +1646,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Grant an API key
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-grant-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-grant-api-key
 	 *
 	 * @param array{
 	 *     refresh?: string, // If 'true', Elasticsearch refreshes the affected shards to make this operation visible to search. If 'wait_for', it waits for a refresh to make this operation visible to search. If 'false', nothing is done with refreshes. (DEFAULT: false)
@@ -1685,7 +1685,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Check user privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-has-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-has-privileges
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1729,7 +1729,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Check user profile privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-has-privileges-user-profile
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-has-privileges-user-profile
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1767,7 +1767,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Invalidate API keys
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-invalidate-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-invalidate-api-key
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1806,7 +1806,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Invalidate a token
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-invalidate-token
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-invalidate-token
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1844,7 +1844,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Authenticate OpenID Connect
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-oidc-authenticate
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-oidc-authenticate
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1882,7 +1882,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Logout of OpenID Connect
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-oidc-logout
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-oidc-logout
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1920,7 +1920,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Prepare OpenID connect authentication
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-oidc-prepare-authentication
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-oidc-prepare-authentication
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1958,7 +1958,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create or update application privileges
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-put-privileges
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-put-privileges
 	 *
 	 * @param array{
 	 *     refresh?: string, // If `true` (the default) then refresh the affected shards to make this operation visible to search, if `wait_for` then wait for a refresh to make this operation visible to search, if `false` then do nothing with refreshes.
@@ -1997,7 +1997,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create or update roles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-put-role
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-put-role
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2039,7 +2039,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create or update role mappings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-put-role-mapping
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-put-role-mapping
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) Role-mapping name
@@ -2080,7 +2080,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create or update users
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-put-user
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-put-user
 	 *
 	 * @param array{
 	 *     username: string, // (REQUIRED) The username of the User
@@ -2121,7 +2121,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create or update a user-managed service account
 	 *
-	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-put-user-managed-service-account
 	 *
 	 * @param array{
 	 *     namespace: string, // (REQUIRED) An identifier for the namespace
@@ -2132,7 +2132,7 @@ class Security extends AbstractEndpoint
 	 *     error_trace?: bool, // Include the stack trace of returned errors. (DEFAULT: false)
 	 *     source?: string, // The URL-encoded request definition. Useful for libraries that do not accept a request body for non-POST requests.
 	 *     filter_path?: string|array<string>, // A comma-separated list of filters used to reduce the response.
-	 *     body: string|array<mixed>, // (REQUIRED) The names of the roles the account is granted, whether it is enabled, and an optional free-text description. If body is a string must be a valid JSON.
+	 *     body: string|array<mixed>, // (REQUIRED) The names of the roles the account is granted, whether it is enabled, an optional free-text description, an optional full name, optional initials, and an optional color. If body is a string must be a valid JSON.
 	 * } $params
 	 *
 	 * @throws MissingParameterException if a required parameter is missing
@@ -2163,7 +2163,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Find API keys with a query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-query-api-keys
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-query-api-keys
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2204,7 +2204,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Find roles with a query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-query-role
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-query-role
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2242,7 +2242,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Find users with a query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-query-user
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-query-user
 	 *
 	 * @param array{
 	 *     with_profile_uid?: bool, // Determines whether to retrieve the user profile UID, if it exists, for the users.
@@ -2280,7 +2280,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Authenticate SAML
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-saml-authenticate
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-saml-authenticate
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -2318,7 +2318,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Logout of SAML completely
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-saml-complete-logout
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-saml-complete-logout
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -2356,7 +2356,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Invalidate SAML
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-saml-invalidate
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-saml-invalidate
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -2394,7 +2394,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Logout of SAML
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-saml-logout
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-saml-logout
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -2432,7 +2432,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Prepare SAML authentication
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-saml-prepare-authentication
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-saml-prepare-authentication
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -2470,7 +2470,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create SAML service provider metadata
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-saml-service-provider-metadata
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-saml-service-provider-metadata
 	 *
 	 * @param array{
 	 *     realm_name: string, // (REQUIRED) The name of the SAML realm to get the metadata for
@@ -2509,7 +2509,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Suggest a user profile
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-suggest-user-profiles
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-suggest-user-profiles
 	 *
 	 * @param array{
 	 *     data?: string|array<string>, // A comma-separated list of filters for the `data` field of the profile document. To return all content use `data=*`. To return a subset of content, use `data=<key>` to retrieve content nested under the specified `<key>`. By default, the API returns no `data` content. It is an error to specify `data` as both the query parameter and the request body field.
@@ -2547,7 +2547,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Update an API key
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-update-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-update-api-key
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2588,7 +2588,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Update a cross-cluster API key
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-update-cross-cluster-api-key
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-update-cross-cluster-api-key
 	 *
 	 * @param array{
 	 *     id: string, // (REQUIRED) The ID of the cross-cluster API key to update
@@ -2628,7 +2628,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Update security index settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-update-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-update-settings
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -2668,7 +2668,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Update user profile data
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-security-update-user-profile-data
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-update-user-profile-data
 	 *
 	 * @param array{
 	 *     uid: string, // (REQUIRED) An unique identifier of the user profile

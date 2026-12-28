@@ -31,7 +31,7 @@ class SearchableSnapshots extends AbstractEndpoint
 	/**
 	 * Get cache statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-searchable-snapshots-cache-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-searchable-snapshots-cache-stats
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -72,7 +72,7 @@ class SearchableSnapshots extends AbstractEndpoint
 	/**
 	 * Clear the cache of searchable snapshots.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-searchable-snapshots-clear-cache
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-searchable-snapshots-clear-cache
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -116,7 +116,7 @@ class SearchableSnapshots extends AbstractEndpoint
 	/**
 	 * Mount a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-searchable-snapshots-mount
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-searchable-snapshots-mount
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) The name of the repository containing the snapshot of the index to mount
@@ -160,7 +160,7 @@ class SearchableSnapshots extends AbstractEndpoint
 	/**
 	 * Get searchable snapshot statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-searchable-snapshots-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-searchable-snapshots-stats
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names

@@ -31,7 +31,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Explain the shard allocations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-allocation-explain
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-allocation-explain
 	 *
 	 * @param array{
 	 *     index?: string, // The name of the index that you would like an explanation for.
@@ -75,7 +75,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Delete component templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-put-component-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-put-component-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -116,7 +116,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Clear cluster voting config exclusions
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-post-voting-config-exclusions
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-post-voting-config-exclusions
 	 *
 	 * @param array{
 	 *     wait_for_removal?: bool, // Specifies whether to wait for all excluded nodes to be removed from the cluster before clearing the voting configuration exclusions list. Defaults to true, meaning that all excluded nodes must be removed from the cluster before this API takes any action. If set to false then the voting configuration exclusions list is cleared even if some excluded nodes are still in the cluster. (DEFAULT: 1)
@@ -153,7 +153,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Check component templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-put-component-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-put-component-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -194,7 +194,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get component templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-put-component-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-put-component-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -240,7 +240,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get cluster-wide settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-get-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-get-settings
 	 *
 	 * @param array{
 	 *     flat_settings?: bool, // If `true`, returns settings in flat format.
@@ -279,7 +279,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get the cluster health status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-health
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-health
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // Limit the information returned to a specific index
@@ -330,7 +330,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get cluster info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-info
 	 * @group serverless
 	 *
 	 * @param array{
@@ -369,7 +369,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get the pending cluster tasks
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-pending-tasks
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-pending-tasks
 	 *
 	 * @param array{
 	 *     local?: bool, // If `true`, the request retrieves information from the local node only. If `false`, information is retrieved from the master node.
@@ -406,7 +406,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Update voting configuration exclusions
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-post-voting-config-exclusions
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-post-voting-config-exclusions
 	 *
 	 * @param array{
 	 *     node_ids?: string|array<string>, // A comma-separated list of the persistent ids of the nodes to exclude from the voting configuration. If specified, you may not also specify node_names.
@@ -445,7 +445,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Create or update a component template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-put-component-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-put-component-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -489,7 +489,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Update the cluster settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-put-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-put-settings
 	 *
 	 * @param array{
 	 *     flat_settings?: bool, // Return settings in flat format
@@ -530,7 +530,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get remote cluster information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-remote-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-remote-info
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -565,7 +565,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Reroute the cluster
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-reroute
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-reroute
 	 *
 	 * @param array{
 	 *     dry_run?: bool, // If true, then the request simulates the operation. It will calculate the result of applying the commands to the current cluster state and return the resulting cluster state after the commands (and rebalancing) have been applied; it will not actually perform the requested changes.
@@ -608,7 +608,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get the cluster state
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-state
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-state
 	 *
 	 * @param array{
 	 *     metric?: string|array<string>, // Limit the information returned to the specified metrics
@@ -660,7 +660,7 @@ class Cluster extends AbstractEndpoint
 	/**
 	 * Get cluster statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cluster-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cluster-stats
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs or names to limit the returned information; use `_local` to return information from the node you're connecting to, leave empty to get information from all nodes

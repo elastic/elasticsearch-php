@@ -31,7 +31,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Delete GeoIP database configurations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-delete-geoip-database
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-delete-geoip-database
 	 *
 	 * @param array{
 	 *     id: string|array<string>, // (REQUIRED) A comma-separated list of geoip database configurations to delete
@@ -71,7 +71,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Delete IP geolocation database configurations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-delete-ip-location-database
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-delete-ip-location-database
 	 *
 	 * @param array{
 	 *     id: string|array<string>, // (REQUIRED) A comma-separated list of ip location database configurations to delete
@@ -111,7 +111,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Delete pipelines
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-delete-pipeline
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-delete-pipeline
 	 * @group serverless
 	 *
 	 * @param array{
@@ -187,7 +187,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Get GeoIP database configurations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-get-geoip-database
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-get-geoip-database
 	 *
 	 * @param array{
 	 *     id?: string|array<string>, // A comma-separated list of geoip database configurations to get; use `*` to get all geoip database configurations
@@ -227,7 +227,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Get IP geolocation database configurations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-get-ip-location-database
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-get-ip-location-database
 	 *
 	 * @param array{
 	 *     id?: string|array<string>, // A comma-separated list of ip location database configurations to get; use `*` to get all ip location database configurations
@@ -267,7 +267,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Get pipelines
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-get-pipeline
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-get-pipeline
 	 * @group serverless
 	 *
 	 * @param array{
@@ -346,7 +346,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Create or update a GeoIP database configuration
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-put-geoip-database
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-put-geoip-database
 	 *
 	 * @param array{
 	 *     id: string, // (REQUIRED) The id of the database configuration
@@ -388,7 +388,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Create or update an IP geolocation database configuration
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-put-ip-location-database
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-put-ip-location-database
 	 *
 	 * @param array{
 	 *     id: string, // (REQUIRED) The id of the database configuration
@@ -474,7 +474,7 @@ class Ingest extends AbstractEndpoint
 	/**
 	 * Simulate a pipeline
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ingest-simulate
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ingest-simulate
 	 * @group serverless
 	 *
 	 * @param array{

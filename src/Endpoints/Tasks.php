@@ -31,7 +31,7 @@ class Tasks extends AbstractEndpoint
 	/**
 	 * Cancel a task
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-tasks
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-tasks
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -76,7 +76,7 @@ class Tasks extends AbstractEndpoint
 	/**
 	 * Get task information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-tasks
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-tasks
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -119,7 +119,7 @@ class Tasks extends AbstractEndpoint
 	/**
 	 * Get all tasks
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-tasks
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-tasks
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{

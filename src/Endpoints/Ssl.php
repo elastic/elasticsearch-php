@@ -31,7 +31,7 @@ class Ssl extends AbstractEndpoint
 	/**
 	 * Get SSL certificates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ssl-certificates
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ssl-certificates
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)

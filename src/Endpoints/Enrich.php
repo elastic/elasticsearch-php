@@ -31,7 +31,7 @@ class Enrich extends AbstractEndpoint
 	/**
 	 * Delete an enrich policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-enrich-delete-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-enrich-delete-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -71,7 +71,7 @@ class Enrich extends AbstractEndpoint
 	/**
 	 * Run an enrich policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-enrich-execute-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-enrich-execute-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -112,7 +112,7 @@ class Enrich extends AbstractEndpoint
 	/**
 	 * Get an enrich policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-enrich-get-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-enrich-get-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -154,7 +154,7 @@ class Enrich extends AbstractEndpoint
 	/**
 	 * Create an enrich policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-enrich-put-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-enrich-put-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -196,7 +196,7 @@ class Enrich extends AbstractEndpoint
 	/**
 	 * Get enrich stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-enrich-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-enrich-stats
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. (DEFAULT: 30s)

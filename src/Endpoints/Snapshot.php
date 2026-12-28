@@ -31,7 +31,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Clean up the snapshot repository
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-cleanup-repository
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-cleanup-repository
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -71,7 +71,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Clone a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-clone
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-clone
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -114,7 +114,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Create a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-create
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-create
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -157,7 +157,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Create or update a snapshot repository
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-create-repository
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-create-repository
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -200,7 +200,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Delete snapshots
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-delete
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -241,7 +241,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Delete snapshot repositories
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-delete-repository
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-delete-repository
 	 *
 	 * @param array{
 	 *     repository: string|array<string>, // (REQUIRED) Name of the snapshot repository to unregister. Wildcard (`*`) patterns are supported.
@@ -281,7 +281,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Get snapshot information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-get
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -334,7 +334,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Get snapshot repository information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-get-repository
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-get-repository
 	 *
 	 * @param array{
 	 *     repository?: string|array<string>, // A comma-separated list of repository names
@@ -376,7 +376,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Analyze a snapshot repository
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-repository-analyze
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-repository-analyze
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -428,7 +428,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Verify the repository integrity
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-repository-verify-integrity
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-repository-verify-integrity
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -475,7 +475,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Restore a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-restore
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-restore
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name
@@ -518,7 +518,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Get the snapshot status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-status
 	 *
 	 * @param array{
 	 *     repository?: string, // A repository name
@@ -564,7 +564,7 @@ class Snapshot extends AbstractEndpoint
 	/**
 	 * Verify a snapshot repository
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-snapshot-verify-repository
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-snapshot-verify-repository
 	 *
 	 * @param array{
 	 *     repository: string, // (REQUIRED) A repository name

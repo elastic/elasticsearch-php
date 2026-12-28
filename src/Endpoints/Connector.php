@@ -31,7 +31,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Check in a connector
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-check-in
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-check-in
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -71,7 +71,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Delete a connector
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -112,7 +112,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Get a connector
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -152,7 +152,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Get all connectors
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-list
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-list
 	 * @group serverless
 	 *
 	 * @param array{
@@ -195,7 +195,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Create a connector
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-put
 	 * @group serverless
 	 *
 	 * @param array{
@@ -233,7 +233,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Create or update a connector
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-put
 	 * @group serverless
 	 *
 	 * @param array{
@@ -276,7 +276,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Cancel a connector sync job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-cancel
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-cancel
 	 * @group serverless
 	 *
 	 * @param array{
@@ -315,7 +315,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Check in a connector sync job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-check-in
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-check-in
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -355,7 +355,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Claim a connector sync job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-claim
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-claim
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -397,7 +397,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Delete a connector sync job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -436,7 +436,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Set a connector sync job error
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-error
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-error
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -478,7 +478,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Get a connector sync job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -517,7 +517,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Get all connector sync jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-list
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-list
 	 * @group serverless
 	 *
 	 * @param array{
@@ -558,7 +558,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Create a connector sync job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-post
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-post
 	 * @group serverless
 	 *
 	 * @param array{
@@ -597,7 +597,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Set the connector sync job stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-sync-job-update-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-sync-job-update-stats
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -639,7 +639,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Activate the connector draft filter
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-filtering
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-filtering
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -680,7 +680,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector API key ID
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-api-key-id
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-api-key-id
 	 * @group serverless
 	 *
 	 * @param array{
@@ -721,7 +721,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector configuration
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-configuration
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-configuration
 	 * @group serverless
 	 *
 	 * @param array{
@@ -762,7 +762,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector error field
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-error
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-error
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -804,7 +804,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector features
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-features
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-features
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -846,7 +846,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector filtering
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-filtering
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-filtering
 	 * @group serverless
 	 *
 	 * @param array{
@@ -887,7 +887,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector draft filtering validation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-filtering-validation
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-filtering-validation
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -929,7 +929,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector index name
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-index-name
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-index-name
 	 * @group serverless
 	 *
 	 * @param array{
@@ -970,7 +970,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector name and description
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-name
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-name
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1011,7 +1011,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector is_native flag
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-native
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-native
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1052,7 +1052,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector pipeline
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-pipeline
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-pipeline
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1093,7 +1093,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector scheduling
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-scheduling
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-scheduling
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1134,7 +1134,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector service type
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-service-type
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-service-type
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1175,7 +1175,7 @@ class Connector extends AbstractEndpoint
 	/**
 	 * Update the connector status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-connector-update-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-connector-update-status
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *

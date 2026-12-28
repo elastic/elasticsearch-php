@@ -31,7 +31,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Acknowledge a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-ack-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-ack-watch
 	 *
 	 * @param array{
 	 *     watch_id: string, // (REQUIRED) Watch ID
@@ -74,7 +74,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Activate a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-activate-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-activate-watch
 	 *
 	 * @param array{
 	 *     watch_id: string, // (REQUIRED) Watch ID
@@ -112,7 +112,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Deactivate a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-deactivate-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-deactivate-watch
 	 *
 	 * @param array{
 	 *     watch_id: string, // (REQUIRED) Watch ID
@@ -150,7 +150,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Delete a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-delete-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-delete-watch
 	 *
 	 * @param array{
 	 *     id: string, // (REQUIRED) Watch ID
@@ -188,7 +188,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Run a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-execute-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-execute-watch
 	 *
 	 * @param array{
 	 *     id?: string, // Watch ID
@@ -231,7 +231,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Get Watcher index settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-get-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-get-settings
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -268,7 +268,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Get a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-get-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-get-watch
 	 *
 	 * @param array{
 	 *     id: string, // (REQUIRED) Watch ID
@@ -306,7 +306,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Create or update a watch
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-put-watch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-put-watch
 	 *
 	 * @param array{
 	 *     id: string, // (REQUIRED) Watch ID
@@ -350,7 +350,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Query watches
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-query-watches
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-query-watches
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -387,7 +387,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Start the watch service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-start
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-start
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. (DEFAULT: 30s)
@@ -423,7 +423,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Get Watcher statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-stats
 	 *
 	 * @param array{
 	 *     metric?: string|array<string>, // Controls what additional stat metrics should be include in the response
@@ -464,7 +464,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Stop the watch service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-stop
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-stop
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for the master node. If the master node is not available before the timeout expires, the request fails and returns an error. To indicate that the request should never timeout, set it to `-1`. (DEFAULT: 30s)
@@ -500,7 +500,7 @@ class Watcher extends AbstractEndpoint
 	/**
 	 * Update Watcher index settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-watcher-update-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-watcher-update-settings
 	 *
 	 * @param array{
 	 *     timeout?: int|string, // The period to wait for a response. If no response is received before the timeout expires, the request fails and returns an error.

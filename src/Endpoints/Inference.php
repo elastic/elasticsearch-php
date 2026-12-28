@@ -31,7 +31,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform non-streaming chat completion inference
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-chat-completion
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-non-streaming-chat-completion
 	 * @group serverless
 	 *
 	 * @param array{
@@ -73,7 +73,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform streaming chat completion inference
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-chat-completion-streaming
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-chat-completion-unified
 	 * @group serverless
 	 *
 	 * @param array{
@@ -115,7 +115,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform chat completion inference
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-unified-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-chat-completion-unified
 	 * @group serverless
 	 *
 	 * @param array{
@@ -157,7 +157,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform completion inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-inference
 	 * @group serverless
 	 *
 	 * @param array{
@@ -199,7 +199,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform decision inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-decision
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-decision
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -242,7 +242,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Delete an inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -288,7 +288,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Delete the inference region policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-delete-region-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-delete-region-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -324,7 +324,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform document extraction inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-document-extraction
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-document-extraction
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -367,7 +367,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform embedding inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-embedding
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-embedding
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -410,7 +410,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Get an inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -455,7 +455,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Get the inference region policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-get-region-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-get-region-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -491,7 +491,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-inference
 	 * @group serverless
 	 *
 	 * @param array{
@@ -538,7 +538,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put
 	 * @group serverless
 	 *
 	 * @param array{
@@ -585,7 +585,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a AI21 inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-ai21
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-ai21
 	 * @group serverless
 	 *
 	 * @param array{
@@ -628,7 +628,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an AlibabaCloud AI Search inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-alibabacloud
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-alibabacloud
 	 * @group serverless
 	 *
 	 * @param array{
@@ -671,7 +671,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Amazon Bedrock inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-amazonbedrock
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-amazonbedrock
 	 * @group serverless
 	 *
 	 * @param array{
@@ -714,7 +714,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Amazon SageMaker inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-amazonsagemaker
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-amazonsagemaker
 	 * @group serverless
 	 *
 	 * @param array{
@@ -757,7 +757,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Anthropic inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-anthropic
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-anthropic
 	 * @group serverless
 	 *
 	 * @param array{
@@ -800,7 +800,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Azure AI studio inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-azureaistudio
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-azureaistudio
 	 * @group serverless
 	 *
 	 * @param array{
@@ -843,7 +843,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Azure OpenAI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-azureopenai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-azureopenai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -886,7 +886,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Cohere inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-cohere
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-cohere
 	 * @group serverless
 	 *
 	 * @param array{
@@ -929,7 +929,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Contextual AI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-contextualai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-contextualai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -972,7 +972,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a custom inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-custom
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-custom
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1014,7 +1014,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a DeepSeek inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-deepseek
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-deepseek
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1057,7 +1057,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Elasticsearch inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-elasticsearch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-elasticsearch
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1100,7 +1100,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an ELSER inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-elser
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-elser
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1143,7 +1143,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Fireworks AI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-fireworksai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-fireworksai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1186,7 +1186,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an Google AI Studio inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-googleaistudio
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-googleaistudio
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1229,7 +1229,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Google Vertex AI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-googlevertexai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-googlevertexai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1272,7 +1272,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Groq inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-groq
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-groq
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1315,7 +1315,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Hugging Face inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-hugging-face
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-hugging-face
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1358,7 +1358,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an JinaAI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-jinaai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-jinaai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1401,7 +1401,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Llama inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-llama
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-llama
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1444,7 +1444,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Mistral inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-mistral
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-mistral
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1487,7 +1487,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an NVIDIA inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-nvidia
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-nvidia
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1530,7 +1530,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an OpenAI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-openai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-openai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1573,7 +1573,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create an OpenShift AI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-openshift-ai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-openshift-ai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1616,7 +1616,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create or update the inference region policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-region-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-region-policy
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1656,7 +1656,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a VoyageAI inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-voyageai
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-voyageai
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1699,7 +1699,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Create a Watsonx inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-put-watsonx
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-put-watsonx
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1742,7 +1742,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform reranking inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-inference
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1784,7 +1784,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform sparse embedding inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-inference
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1826,7 +1826,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform streaming inference
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-stream-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-stream-completion
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1868,7 +1868,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Perform text embedding inference on the service
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-inference
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-inference
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1910,7 +1910,7 @@ class Inference extends AbstractEndpoint
 	/**
 	 * Update an inference endpoint
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-inference-update
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-inference-update
 	 * @group serverless
 	 *
 	 * @param array{

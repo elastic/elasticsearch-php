@@ -31,7 +31,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Delete a policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-delete-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-delete-lifecycle
 	 *
 	 * @param array{
 	 *     policy_id: string, // (REQUIRED) The id of the snapshot lifecycle policy to remove
@@ -71,7 +71,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Run a policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-execute-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-execute-lifecycle
 	 *
 	 * @param array{
 	 *     policy_id: string, // (REQUIRED) The id of the snapshot lifecycle policy to be executed
@@ -111,7 +111,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Run a retention policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-execute-retention
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-execute-retention
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -148,7 +148,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Get policy information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-get-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-get-lifecycle
 	 *
 	 * @param array{
 	 *     policy_id?: string|array<string>, // Comma-separated list of snapshot lifecycle policies to retrieve
@@ -190,7 +190,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Get snapshot lifecycle management statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-get-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-get-stats
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -227,7 +227,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Get the snapshot lifecycle management status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-get-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-get-status
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. To indicate that the request should never timeout, set it to `-1`. (DEFAULT: 30s)
@@ -264,7 +264,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Create or update a policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-put-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-put-lifecycle
 	 *
 	 * @param array{
 	 *     policy_id: string, // (REQUIRED) The id of the snapshot lifecycle policy
@@ -306,7 +306,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Start snapshot lifecycle management
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-start
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-start
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. To indicate that the request should never timeout, set it to `-1`. (DEFAULT: 30s)
@@ -343,7 +343,7 @@ class Slm extends AbstractEndpoint
 	/**
 	 * Stop snapshot lifecycle management
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-slm-stop
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-slm-stop
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. To indicate that the request should never timeout, set it to `-1`. (DEFAULT: 30s)

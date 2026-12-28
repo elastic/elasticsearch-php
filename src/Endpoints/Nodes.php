@@ -31,7 +31,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Clear the archived repositories metering
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-clear-repositories-metering-archive
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-clear-repositories-metering-archive
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -71,7 +71,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Get cluster repositories metering
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-get-repositories-metering-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-get-repositories-metering-info
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -110,7 +110,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Get the hot threads for nodes
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-hot-threads
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-hot-threads
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs or names to limit the returned information; use `_local` to return information from the node you're connecting to, leave empty to get information from all nodes
@@ -157,7 +157,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Get node information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-info
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs or names to limit the returned information; use `_local` to return information from the node you're connecting to, leave empty to get information from all nodes
@@ -206,7 +206,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Reload the keystore on nodes in the cluster
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-reload-secure-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-reload-secure-settings
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs to span the reload/reinit call. Should stay empty because reloading usually involves all cluster nodes.
@@ -249,7 +249,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Get node statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-stats
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs or names to limit the returned information; use `_local` to return information from the node you're connecting to, leave empty to get information from all nodes
@@ -312,7 +312,7 @@ class Nodes extends AbstractEndpoint
 	/**
 	 * Get feature usage information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-nodes-usage
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-nodes-usage
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs or names to limit the returned information; use `_local` to return information from the node you're connecting to, leave empty to get information from all nodes

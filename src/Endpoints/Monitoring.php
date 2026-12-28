@@ -31,7 +31,7 @@ class Monitoring extends AbstractEndpoint
 	/**
 	 * Send monitoring data
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch
+	 * @link https://www.elastic.co/docs/api/elasticsearch
 	 *
 	 * @param array{
 	 *     system_id?: string, // Identifier of the monitored system

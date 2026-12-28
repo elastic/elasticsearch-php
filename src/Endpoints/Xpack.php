@@ -31,7 +31,7 @@ class Xpack extends AbstractEndpoint
 	/**
 	 * Get information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-info
 	 *
 	 * @param array{
 	 *     human?: bool, // Defines whether additional human-readable information is included in the response. In particular, it adds descriptions and a tag line. (DEFAULT: 1)
@@ -69,7 +69,7 @@ class Xpack extends AbstractEndpoint
 	/**
 	 * Get usage information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-xpack
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-xpack
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. To indicate that the request should never timeout, set it to `-1`. (DEFAULT: 30s)

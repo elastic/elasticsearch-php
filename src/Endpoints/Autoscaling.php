@@ -31,7 +31,7 @@ class Autoscaling extends AbstractEndpoint
 	/**
 	 * Delete an autoscaling policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-autoscaling-delete-autoscaling-policy
+	 * @link https://www.elastic.co/docs/deploy-manage/autoscaling
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) the name of the autoscaling policy
@@ -71,7 +71,7 @@ class Autoscaling extends AbstractEndpoint
 	/**
 	 * Get the autoscaling capacity
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-autoscaling-get-autoscaling-capacity
+	 * @link https://www.elastic.co/docs/deploy-manage/autoscaling
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -107,7 +107,7 @@ class Autoscaling extends AbstractEndpoint
 	/**
 	 * Get an autoscaling policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-autoscaling-get-autoscaling-capacity
+	 * @link https://www.elastic.co/docs/deploy-manage/autoscaling
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) the name of the autoscaling policy
@@ -146,7 +146,7 @@ class Autoscaling extends AbstractEndpoint
 	/**
 	 * Create or update an autoscaling policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-autoscaling-put-autoscaling-policy
+	 * @link https://www.elastic.co/docs/deploy-manage/autoscaling
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) the name of the autoscaling policy

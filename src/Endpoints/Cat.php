@@ -31,7 +31,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get aliases
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-aliases
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-aliases
 	 * @group serverless
 	 *
 	 * @param array{
@@ -81,7 +81,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get shard allocation information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-allocation
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-allocation
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // A comma-separated list of node IDs or names to limit the returned information
@@ -130,7 +130,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get circuit breakers statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-circuit-breaker
 	 *
 	 * @param array{
 	 *     circuit_breaker_patterns?: string|array<string>, // A comma-separated list of regular-expressions to filter the circuit breakers in the output
@@ -179,7 +179,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get component templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-component-templates
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-component-templates
 	 * @group serverless
 	 *
 	 * @param array{
@@ -229,7 +229,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get a document count
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-count
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-count
 	 * @group serverless
 	 *
 	 * @param array{
@@ -277,7 +277,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get field data cache information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-fielddata
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-fielddata
 	 *
 	 * @param array{
 	 *     fields?: string|array<string>, // A comma-separated list of fields to return the fielddata size
@@ -324,7 +324,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get the cluster health status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-health
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-health
 	 *
 	 * @param array{
 	 *     format?: string, // a short version of the Accept header, e.g. json, yaml (DEFAULT: text)
@@ -367,7 +367,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get CAT help
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-cat
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-cat
 	 * @group serverless
 	 *
 	 * @param array{
@@ -403,7 +403,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get index information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-indices
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-indices
 	 * @group serverless
 	 *
 	 * @param array{
@@ -456,7 +456,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get master node information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-master
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-master
 	 *
 	 * @param array{
 	 *     format?: string, // a short version of the Accept header, e.g. json, yaml (DEFAULT: text)
@@ -500,7 +500,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get data frame analytics jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-ml-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-ml-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -549,7 +549,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get datafeeds
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-ml-datafeeds
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-ml-datafeeds
 	 * @group serverless
 	 *
 	 * @param array{
@@ -598,7 +598,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get anomaly detection jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-ml-jobs
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-ml-jobs
 	 * @group serverless
 	 *
 	 * @param array{
@@ -647,7 +647,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get trained models
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-ml-trained-models
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-ml-trained-models
 	 * @group serverless
 	 *
 	 * @param array{
@@ -698,7 +698,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get node attribute information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-nodeattrs
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-nodeattrs
 	 *
 	 * @param array{
 	 *     format?: string, // a short version of the Accept header, e.g. json, yaml (DEFAULT: text)
@@ -742,7 +742,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get node information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-nodes
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-nodes
 	 *
 	 * @param array{
 	 *     bytes?: string, // The unit in which to display byte values
@@ -787,7 +787,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get pending task information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-pending-tasks
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-pending-tasks
 	 *
 	 * @param array{
 	 *     format?: string, // a short version of the Accept header, e.g. json, yaml (DEFAULT: text)
@@ -831,7 +831,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get plugin information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-plugins
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-plugins
 	 *
 	 * @param array{
 	 *     format?: string, // a short version of the Accept header, e.g. json, yaml (DEFAULT: text)
@@ -876,7 +876,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get shard recovery information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-recovery
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-recovery
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // Comma-separated list or wildcard expression of index names to limit the returned information
@@ -925,7 +925,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get snapshot repository information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-repositories
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-repositories
 	 *
 	 * @param array{
 	 *     format?: string, // a short version of the Accept header, e.g. json, yaml (DEFAULT: text)
@@ -969,7 +969,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get segment information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-segments
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-segments
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names to limit the returned information
@@ -1023,7 +1023,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get shard information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-shards
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-shards
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names to limit the returned information
@@ -1071,7 +1071,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get snapshot information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-snapshots
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-snapshots
 	 *
 	 * @param array{
 	 *     repository?: string|array<string>, // Name of repository from which to fetch the snapshot information
@@ -1120,7 +1120,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get task information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-tasks
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-tasks
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -1169,7 +1169,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get index template information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-templates
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-templates
 	 *
 	 * @param array{
 	 *     name?: string, // A pattern that returned template names must match
@@ -1218,7 +1218,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get thread pool statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-thread-pool
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-thread-pool
 	 *
 	 * @param array{
 	 *     thread_pool_patterns?: string|array<string>, // A comma-separated list of regular-expressions to filter the thread pools in the output
@@ -1267,7 +1267,7 @@ class Cat extends AbstractEndpoint
 	/**
 	 * Get transform information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cat-transforms
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cat-transforms
 	 * @group serverless
 	 *
 	 * @param array{

@@ -31,7 +31,7 @@ class Fleet extends AbstractEndpoint
 	/**
 	 * Get global checkpoints
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-fleet
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-fleet
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the index.

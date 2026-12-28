@@ -860,7 +860,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Delete a user-managed service account
 	 *
-	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-delete-user-managed-service-account
 	 *
 	 * @param array{
 	 *     namespace: string, // (REQUIRED) An identifier for the namespace
@@ -2121,7 +2121,7 @@ class Security extends AbstractEndpoint
 	/**
 	 * Create or update a user-managed service account
 	 *
-	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-security-put-user-managed-service-account
 	 *
 	 * @param array{
 	 *     namespace: string, // (REQUIRED) An identifier for the namespace

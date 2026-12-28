@@ -31,7 +31,7 @@ class Graph extends AbstractEndpoint
 	/**
 	 * Explore graph analytics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-graph
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-graph
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma-separated list of index names to search; use `_all` or empty string to perform the operation on all indices

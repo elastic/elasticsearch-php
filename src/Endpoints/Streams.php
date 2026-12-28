@@ -31,7 +31,7 @@ class Streams extends AbstractEndpoint
 	/**
 	 * Disable the Logs Streams feature for this cluster
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-streams-logs-disable
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -73,7 +73,7 @@ class Streams extends AbstractEndpoint
 	/**
 	 * Enable the Logs Streams feature for this cluster
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-streams-logs-enable
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -115,7 +115,7 @@ class Streams extends AbstractEndpoint
 	/**
 	 * Return the current status of the streams feature for each streams type
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-streams-status
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *

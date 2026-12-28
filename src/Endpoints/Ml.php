@@ -31,7 +31,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Clear trained model deployment cache
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-clear-trained-model-deployment-cache
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-clear-trained-model-deployment-cache
 	 *
 	 * @param array{
 	 *     model_id: string, // (REQUIRED) The unique identifier of the trained model.
@@ -70,7 +70,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Close anomaly detection jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-close-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-close-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -114,7 +114,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete a calendar
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-calendar
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-calendar
 	 * @group serverless
 	 *
 	 * @param array{
@@ -153,7 +153,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete events from a calendar
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-calendar-event
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-calendar-event
 	 * @group serverless
 	 *
 	 * @param array{
@@ -193,7 +193,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete anomaly jobs from a calendar
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-calendar-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-calendar-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -233,7 +233,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete a data frame analytics job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -274,7 +274,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete a datafeed
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-datafeed
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-datafeed
 	 * @group serverless
 	 *
 	 * @param array{
@@ -314,7 +314,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete expired ML data
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-expired-data
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-expired-data
 	 *
 	 * @param array{
 	 *     job_id?: string, // The ID of the job(s) to perform expired data hygiene for
@@ -358,7 +358,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete a filter
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-filter
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-filter
 	 * @group serverless
 	 *
 	 * @param array{
@@ -397,7 +397,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete forecasts from a job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-forecast
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-forecast
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job from which to delete forecasts
@@ -442,7 +442,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete an anomaly detection job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -484,7 +484,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete a model snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-model-snapshot
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-model-snapshot
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job to fetch
@@ -523,7 +523,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete an unreferenced trained model
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-trained-model
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-trained-model
 	 * @group serverless
 	 *
 	 * @param array{
@@ -564,7 +564,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Delete a trained model alias
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-delete-trained-model-alias
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-delete-trained-model-alias
 	 * @group serverless
 	 *
 	 * @param array{
@@ -605,7 +605,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Estimate job model memory usage
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-estimate-model-memory
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-estimate-model-memory
 	 * @group serverless
 	 *
 	 * @param array{
@@ -644,7 +644,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Evaluate data frame analytics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-evaluate-data-frame
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-evaluate-data-frame
 	 * @group serverless
 	 *
 	 * @param array{
@@ -683,7 +683,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Explain data frame analytics config
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-explain-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-explain-data-frame-analytics
 	 *
 	 * @param array{
 	 *     id?: string, // The ID of the data frame analytics to explain
@@ -725,7 +725,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Force buffered data to be processed
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-flush-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-flush-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -771,7 +771,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Predict future behavior of a time series
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-forecast
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-forecast
 	 * @group serverless
 	 *
 	 * @param array{
@@ -815,7 +815,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly detection job results for buckets
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-buckets
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-buckets
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) ID of the job to get bucket results from
@@ -869,7 +869,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get info about events in calendars
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-calendar-events
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-calendar-events
 	 * @group serverless
 	 *
 	 * @param array{
@@ -913,7 +913,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get calendar configuration info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-calendars
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-calendars
 	 * @group serverless
 	 *
 	 * @param array{
@@ -958,7 +958,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly detection job results for categories
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-categories
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-categories
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The name of the job
@@ -1006,7 +1006,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get data frame analytics job configuration info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1051,7 +1051,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get data frame analytics job stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-data-frame-analytics-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-data-frame-analytics-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1096,7 +1096,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get datafeed stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-datafeed-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-datafeed-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1138,7 +1138,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get datafeeds configuration info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-datafeeds
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-datafeeds
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1181,7 +1181,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get filters
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-filters
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-filters
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1224,7 +1224,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly detection job results for influencers
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-influencers
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-influencers
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) Identifier for the anomaly detection job
@@ -1272,7 +1272,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly detection job stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-job-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-job-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1314,7 +1314,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly detection jobs configuration info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-jobs
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-jobs
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1357,7 +1357,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get machine learning memory usage info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-memory-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-memory-stats
 	 *
 	 * @param array{
 	 *     node_id?: string, // Specifies the node or nodes to retrieve stats for.
@@ -1399,7 +1399,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly detection job model snapshot upgrade usage info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-model-snapshot-upgrade-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-model-snapshot-upgrade-stats
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job. May be a wildcard, comma separated list or `_all`.
@@ -1439,7 +1439,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get model snapshots info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-model-snapshots
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-model-snapshots
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job to fetch
@@ -1490,7 +1490,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get overall bucket results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-overall-buckets
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-overall-buckets
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1538,7 +1538,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get anomaly records for an anomaly detection job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-records
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-records
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job
@@ -1586,7 +1586,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get trained model configuration info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-trained-models
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-trained-models
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1634,7 +1634,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get trained models usage info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-get-trained-models-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-get-trained-models-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1678,7 +1678,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Evaluate a trained model
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-infer-trained-model
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-infer-trained-model
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1720,7 +1720,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Get machine learning information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-info
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1755,7 +1755,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Open anomaly detection jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-open-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-open-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1797,7 +1797,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Add scheduled events to the calendar
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-post-calendar-events
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-post-calendar-events
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1838,7 +1838,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Send data to an anomaly detection job for analysis
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-post-data
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-post-data
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The name of the job receiving the data
@@ -1880,7 +1880,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Preview features used by data frame analytics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-preview-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-preview-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1923,7 +1923,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Preview a datafeed
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-preview-datafeed
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-preview-datafeed
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1968,7 +1968,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create a calendar
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-calendar
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-calendar
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2009,7 +2009,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Add anomaly detection job to calendar
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-calendar-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-calendar-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2049,7 +2049,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create a data frame analytics job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2090,7 +2090,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create a datafeed
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-datafeed
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-datafeed
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2135,7 +2135,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create a filter
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-filter
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-filter
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2176,7 +2176,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create an anomaly detection job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2221,7 +2221,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create a trained model
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-trained-model
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-trained-model
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2264,7 +2264,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create or update a trained model alias
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-trained-model-alias
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-trained-model-alias
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2306,7 +2306,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create part of a trained model definition
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-trained-model-definition-part
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-trained-model-definition-part
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2348,7 +2348,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Create a trained model vocabulary
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-put-trained-model-vocabulary
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-put-trained-model-vocabulary
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2389,7 +2389,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Reset an anomaly detection job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-reset-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-reset-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2430,7 +2430,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Revert to a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-revert-model-snapshot
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-revert-model-snapshot
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job to fetch
@@ -2472,7 +2472,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Set upgrade_mode for ML indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-set-upgrade-mode
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-set-upgrade-mode
 	 *
 	 * @param array{
 	 *     enabled?: bool, // When `true`, it enables `upgrade_mode` which temporarily halts all job and datafeed tasks and prohibits new job and datafeed tasks from starting.
@@ -2509,7 +2509,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Start a data frame analytics job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-start-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-start-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2551,7 +2551,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Start datafeeds
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-start-datafeed
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-start-datafeed
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2595,7 +2595,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Start a trained model deployment
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-start-trained-model-deployment
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-start-trained-model-deployment
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2644,7 +2644,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Stop data frame analytics jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-stop-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-stop-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2688,7 +2688,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Stop datafeeds
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-stop-datafeed
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-stop-datafeed
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2733,7 +2733,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Stop a trained model deployment
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-stop-trained-model-deployment
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-stop-trained-model-deployment
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2776,7 +2776,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Update a data frame analytics job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-update-data-frame-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-update-data-frame-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2817,7 +2817,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Update a datafeed
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-update-datafeed
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-update-datafeed
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2862,7 +2862,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Update a filter
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-update-filter
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-update-filter
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2903,7 +2903,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Update an anomaly detection job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-update-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-update-job
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2944,7 +2944,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Update a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-update-model-snapshot
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-update-model-snapshot
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job to fetch
@@ -2985,7 +2985,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Update a trained model deployment
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-update-trained-model-deployment
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-update-trained-model-deployment
 	 * @group serverless
 	 *
 	 * @param array{
@@ -3027,7 +3027,7 @@ class Ml extends AbstractEndpoint
 	/**
 	 * Upgrade a snapshot
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ml-upgrade-job-snapshot
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ml-upgrade-job-snapshot
 	 *
 	 * @param array{
 	 *     job_id: string, // (REQUIRED) The ID of the job

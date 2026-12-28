@@ -31,7 +31,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Delete auto-follow patterns
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-delete-auto-follow-pattern
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-delete-auto-follow-pattern
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the auto follow pattern.
@@ -70,7 +70,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Create a follower
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-follow
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-follow
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the follower index
@@ -112,7 +112,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Get follower information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-follow-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-follow-info
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma-separated list of index patterns; use `_all` to perform the operation on all indices
@@ -151,7 +151,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Get follower stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-follow-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-follow-stats
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma-separated list of index patterns; use `_all` to perform the operation on all indices
@@ -190,7 +190,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Forget a follower
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-forget-follower
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-forget-follower
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) the name of the leader index for which specified follower retention leases should be removed
@@ -231,7 +231,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Get auto-follow patterns
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-get-auto-follow-pattern-1
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-get-auto-follow-pattern
 	 *
 	 * @param array{
 	 *     name?: string, // The name of the auto follow pattern.
@@ -272,7 +272,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Pause an auto-follow pattern
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-pause-auto-follow-pattern
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-pause-auto-follow-pattern
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the auto follow pattern that should pause discovering new indices to follow.
@@ -311,7 +311,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Pause a follower
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-pause-follow
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-pause-follow
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the follower index that should pause following its leader index.
@@ -350,7 +350,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Create or update auto-follow patterns
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-put-auto-follow-pattern
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-put-auto-follow-pattern
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the auto follow pattern.
@@ -391,7 +391,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Resume an auto-follow pattern
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-resume-auto-follow-pattern
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-resume-auto-follow-pattern
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the auto follow pattern to resume discovering new indices to follow.
@@ -430,7 +430,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Resume a follower
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-resume-follow
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-resume-follow
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the follow index to resume following.
@@ -471,7 +471,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Get cross-cluster replication stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-stats
 	 *
 	 * @param array{
 	 *     timeout?: int|string, // The period to wait for a response. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -508,7 +508,7 @@ class Ccr extends AbstractEndpoint
 	/**
 	 * Unfollow an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ccr-unfollow
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ccr-unfollow
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the follower index that should be turned into a regular index.

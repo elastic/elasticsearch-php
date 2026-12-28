@@ -31,7 +31,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Delete a rollup job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-delete-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-delete-job
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -70,7 +70,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Get rollup job information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-get-jobs
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-get-jobs
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -111,7 +111,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Get the rollup job capabilities
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-get-rollup-caps
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-get-rollup-caps
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -152,7 +152,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Get the rollup index capabilities
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-get-rollup-index-caps
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-get-rollup-index-caps
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -191,7 +191,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Create a rollup job
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-put-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-put-job
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -232,7 +232,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Search rolled-up data
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-rollup-search
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-rollup-search
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -275,7 +275,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Start rollup jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-start-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-start-job
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -314,7 +314,7 @@ class Rollup extends AbstractEndpoint
 	/**
 	 * Stop rollup jobs
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rollup-stop-job
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rollup-stop-job
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{

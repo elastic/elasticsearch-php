@@ -31,7 +31,7 @@ class Eql extends AbstractEndpoint
 	/**
 	 * Delete an async EQL search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-eql-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-eql-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -70,7 +70,7 @@ class Eql extends AbstractEndpoint
 	/**
 	 * Get async EQL search results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-eql-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-eql-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -111,7 +111,7 @@ class Eql extends AbstractEndpoint
 	/**
 	 * Get the async EQL status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-eql-get-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-eql-get-status
 	 * @group serverless
 	 *
 	 * @param array{
@@ -150,7 +150,7 @@ class Eql extends AbstractEndpoint
 	/**
 	 * Get EQL search results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-eql-search
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-eql-search
 	 * @group serverless
 	 *
 	 * @param array{

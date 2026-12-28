@@ -31,7 +31,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Delete a synonym set
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-delete-synonym
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-delete-synonym
 	 * @group serverless
 	 *
 	 * @param array{
@@ -70,7 +70,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Delete a synonym rule
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-delete-synonym-rule
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-delete-synonym-rule
 	 * @group serverless
 	 *
 	 * @param array{
@@ -112,7 +112,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Get a synonym set
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-get-synonym
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-get-synonym
 	 * @group serverless
 	 *
 	 * @param array{
@@ -154,7 +154,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Get a synonym rule
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-get-synonym-rule
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-get-synonym-rule
 	 * @group serverless
 	 *
 	 * @param array{
@@ -195,7 +195,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Get all synonym sets
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-get-synonym
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-get-synonym
 	 * @group serverless
 	 *
 	 * @param array{
@@ -233,7 +233,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Create or update a synonym set
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-put-synonym
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-put-synonym
 	 * @group serverless
 	 *
 	 * @param array{
@@ -276,7 +276,7 @@ class Synonyms extends AbstractEndpoint
 	/**
 	 * Create or update a synonym rule
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-synonyms-put-synonym-rule
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-synonyms-put-synonym-rule
 	 * @group serverless
 	 *
 	 * @param array{

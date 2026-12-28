@@ -31,7 +31,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Delete a search application
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -70,7 +70,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Delete a behavioral analytics collection
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-delete-behavioral-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-delete-behavioral-analytics
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -110,7 +110,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Get search application details
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -149,7 +149,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Get behavioral analytics collections
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-get-behavioral-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-get-behavioral-analytics
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -191,7 +191,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Get search applications
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-get-behavioral-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-get-behavioral-analytics
 	 * @group serverless
 	 *
 	 * @param array{
@@ -230,7 +230,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Create a behavioral analytics collection event
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-post-behavioral-analytics-event
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-post-behavioral-analytics-event
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -274,7 +274,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Create or update a search application
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-put
 	 * @group serverless
 	 *
 	 * @param array{
@@ -316,7 +316,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Create a behavioral analytics collection
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-put-behavioral-analytics
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-put-behavioral-analytics
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -356,7 +356,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Render a search application query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-render-query
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-render-query
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -397,7 +397,7 @@ class SearchApplication extends AbstractEndpoint
 	/**
 	 * Run a search application search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-application-search
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-application-search
 	 * @group serverless
 	 *
 	 * @param array{

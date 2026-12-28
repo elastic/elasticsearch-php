@@ -31,7 +31,7 @@ class AsyncSearch extends AbstractEndpoint
 	/**
 	 * Delete an async search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-async-search-submit
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-async-search-submit
 	 * @group serverless
 	 *
 	 * @param array{
@@ -70,7 +70,7 @@ class AsyncSearch extends AbstractEndpoint
 	/**
 	 * Get async search results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-async-search-submit
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-async-search-submit
 	 * @group serverless
 	 *
 	 * @param array{
@@ -113,7 +113,7 @@ class AsyncSearch extends AbstractEndpoint
 	/**
 	 * Get the async search status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-async-search-submit
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-async-search-submit
 	 * @group serverless
 	 *
 	 * @param array{
@@ -153,7 +153,7 @@ class AsyncSearch extends AbstractEndpoint
 	/**
 	 * Run an async search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-async-search-submit
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-async-search-submit
 	 * @group serverless
 	 *
 	 * @param array{

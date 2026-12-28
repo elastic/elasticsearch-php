@@ -31,7 +31,7 @@ class License extends AbstractEndpoint
 	/**
 	 * Delete the license
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-delete
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. (DEFAULT: 30s)
@@ -68,12 +68,13 @@ class License extends AbstractEndpoint
 	/**
 	 * Get license information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-get
 	 * @group serverless
 	 *
 	 * @param array{
 	 *     local?: bool, // Specifies whether to retrieve local information. From 9.2 onwards the default value is `true`, which means the information is retrieved from the responding node. In earlier versions the default is `false`, which means the information is retrieved from the elected master node. (DEFAULT: 1)
 	 *     accept_enterprise?: bool, // If `true`, this parameter returns enterprise for Enterprise license types. If `false`, this parameter returns platinum for both platinum and enterprise license types. This behavior is maintained for backwards compatibility. This parameter is deprecated and will always be set to true in 8.x. (DEFAULT: 1)
+	 *     master_timeout?: int|string, // Timeout for processing on master node (DEFAULT: 30s)
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
 	 *     human?: bool, // Return human readable values for statistics. (DEFAULT: true)
 	 *     error_trace?: bool, // Include the stack trace of returned errors. (DEFAULT: false)
@@ -93,7 +94,7 @@ class License extends AbstractEndpoint
 		$url = '/_license';
 		$method = 'GET';
 
-		$url = $this->addQueryString($url, $params, ['local','accept_enterprise','pretty','human','error_trace','source','filter_path']);
+		$url = $this->addQueryString($url, $params, ['local','accept_enterprise','master_timeout','pretty','human','error_trace','source','filter_path']);
 		$headers = [
 			'Accept' => 'application/json',
 		];
@@ -106,9 +107,10 @@ class License extends AbstractEndpoint
 	/**
 	 * Get the basic license status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-get-basic-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-get-basic-status
 	 *
 	 * @param array{
+	 *     master_timeout?: int|string, // Timeout for processing on master node (DEFAULT: 30s)
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
 	 *     human?: bool, // Return human readable values for statistics. (DEFAULT: true)
 	 *     error_trace?: bool, // Include the stack trace of returned errors. (DEFAULT: false)
@@ -128,7 +130,7 @@ class License extends AbstractEndpoint
 		$url = '/_license/basic_status';
 		$method = 'GET';
 
-		$url = $this->addQueryString($url, $params, ['pretty','human','error_trace','source','filter_path']);
+		$url = $this->addQueryString($url, $params, ['master_timeout','pretty','human','error_trace','source','filter_path']);
 		$headers = [
 			'Accept' => 'application/json',
 		];
@@ -141,9 +143,10 @@ class License extends AbstractEndpoint
 	/**
 	 * Get the trial status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-get-trial-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-get-trial-status
 	 *
 	 * @param array{
+	 *     master_timeout?: int|string, // Timeout for processing on master node (DEFAULT: 30s)
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
 	 *     human?: bool, // Return human readable values for statistics. (DEFAULT: true)
 	 *     error_trace?: bool, // Include the stack trace of returned errors. (DEFAULT: false)
@@ -163,7 +166,7 @@ class License extends AbstractEndpoint
 		$url = '/_license/trial_status';
 		$method = 'GET';
 
-		$url = $this->addQueryString($url, $params, ['pretty','human','error_trace','source','filter_path']);
+		$url = $this->addQueryString($url, $params, ['master_timeout','pretty','human','error_trace','source','filter_path']);
 		$headers = [
 			'Accept' => 'application/json',
 		];
@@ -176,7 +179,7 @@ class License extends AbstractEndpoint
 	/**
 	 * Update the license
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-post
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-post
 	 *
 	 * @param array{
 	 *     acknowledge?: bool, // To update a license, you must accept the acknowledge messages and set this parameter to `true`. In particular, if you are upgrading or downgrading a license, you must acknowlege the feature changes.
@@ -216,7 +219,7 @@ class License extends AbstractEndpoint
 	/**
 	 * Start a basic license
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-post-start-basic
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-post-start-basic
 	 *
 	 * @param array{
 	 *     acknowledge?: bool, // To start a basic license, you must accept the acknowledge messages and set this parameter to `true`.
@@ -254,7 +257,7 @@ class License extends AbstractEndpoint
 	/**
 	 * Start a trial
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-license-post-start-trial
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-license-post-start-trial
 	 *
 	 * @param array{
 	 *     type?: string, // The type of trial license to generate (DEFAULT: trial)

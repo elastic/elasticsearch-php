@@ -31,7 +31,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Delete a lifecycle policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-delete-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-delete-lifecycle
 	 *
 	 * @param array{
 	 *     policy: string, // (REQUIRED) The name of the index lifecycle policy
@@ -71,7 +71,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Explain the lifecycle state
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-explain-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-explain-lifecycle
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the index to explain
@@ -113,7 +113,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Get lifecycle policies
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-get-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-get-lifecycle
 	 *
 	 * @param array{
 	 *     policy?: string, // The name of the index lifecycle policy
@@ -155,7 +155,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Get the ILM status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-get-status
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-get-status
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -190,7 +190,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Migrate to data tiers routing
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-migrate-to-data-tiers
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-migrate-to-data-tiers
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // The period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. It can also be set to `-1` to indicate that the request should never timeout. (DEFAULT: 30s)
@@ -229,7 +229,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Move to a lifecycle step
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-move-to-step
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-move-to-step
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the index whose lifecycle step is to change
@@ -269,7 +269,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Create or update a lifecycle policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-put-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-put-lifecycle
 	 *
 	 * @param array{
 	 *     policy: string, // (REQUIRED) The name of the index lifecycle policy
@@ -311,7 +311,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Remove policies from an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-remove-policy
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-remove-policy
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the index to remove policy on
@@ -349,7 +349,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Retry a policy
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-retry
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-retry
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the indices (comma-separated) whose failed lifecycle step is to be retry
@@ -387,7 +387,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Start the ILM plugin
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-start
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-start
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)
@@ -424,7 +424,7 @@ class Ilm extends AbstractEndpoint
 	/**
 	 * Stop the ILM plugin
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-ilm-stop
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-ilm-stop
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. If no response is received before the timeout expires, the request fails and returns an error. (DEFAULT: 30s)

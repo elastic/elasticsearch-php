@@ -31,7 +31,6 @@ class Shutdown extends AbstractEndpoint
 	/**
 	 * Cancel node shutdown preparations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-shutdown-delete-node
 	 *
 	 * @param array{
 	 *     node_id: string, // (REQUIRED) The node id of node to be removed from the shutdown state
@@ -72,7 +71,6 @@ class Shutdown extends AbstractEndpoint
 	/**
 	 * Get the shutdown status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-shutdown-get-node
 	 *
 	 * @param array{
 	 *     node_id?: string|array<string>, // Comma-separated list of nodes for which to retrieve the shutdown status
@@ -114,7 +112,6 @@ class Shutdown extends AbstractEndpoint
 	/**
 	 * Prepare a node to be shut down
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-shutdown-put-node
 	 *
 	 * @param array{
 	 *     node_id: string, // (REQUIRED) The node id of node to be shut down

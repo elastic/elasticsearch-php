@@ -31,7 +31,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Add an index block
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-add-block
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-add-block
 	 * @group serverless
 	 *
 	 * @param array{
@@ -76,7 +76,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get tokens from text analysis
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-analyze
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-analyze
 	 * @group serverless
 	 *
 	 * @param array{
@@ -120,7 +120,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Cancel a migration reindex operation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-cancel-migrate-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-cancel-migrate-reindex
 	 * @group serverless
 	 *
 	 * @param array{
@@ -160,7 +160,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Clear the cache
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-clear-cache
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-clear-cache
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index name to limit the operation
@@ -207,7 +207,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Clone an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-clone
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-clone
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the source index to clone
@@ -251,7 +251,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Close an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-close
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-close
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma separated list of indices to close
@@ -295,7 +295,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-create
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-create
 	 * @group serverless
 	 *
 	 * @param array{
@@ -339,7 +339,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create a data stream
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-create-data-stream
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-create-data-stream
 	 * @group serverless
 	 *
 	 * @param array{
@@ -380,7 +380,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create an index from a source index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-create-from
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-create-from
 	 * @group serverless
 	 *
 	 * @param array{
@@ -422,7 +422,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data stream stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-data-streams-stats-1
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-data-streams-stats
 	 *
 	 * @param array{
 	 *     name?: string|array<string>, // A comma-separated list of data stream names; use `_all` or empty string to perform the operation on all data streams
@@ -463,7 +463,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -507,7 +507,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete an alias
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete-alias
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete-alias
 	 * @group serverless
 	 *
 	 * @param array{
@@ -549,7 +549,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete data stream lifecycles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete-data-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete-data-lifecycle
 	 *
 	 * @param array{
 	 *     name: string|array<string>, // (REQUIRED) A comma-separated list of data streams of which the data stream lifecycle will be deleted; use `*` to get all data streams
@@ -590,7 +590,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete data streams
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete-data-stream
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete-data-stream
 	 * @group serverless
 	 *
 	 * @param array{
@@ -631,7 +631,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete data stream options
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete-data-stream-options
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete-data-stream-options
 	 *
 	 * @param array{
 	 *     name: string|array<string>, // (REQUIRED) A comma-separated list of data streams of which the data stream options will be deleted; use `*` to get all data streams
@@ -672,7 +672,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete an index template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete-index-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete-index-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -713,7 +713,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Delete a legacy index template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-delete-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-delete-template
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the template
@@ -753,7 +753,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Analyze the index disk usage
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-disk-usage
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-disk-usage
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -797,7 +797,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Downsample an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-downsample
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-downsample
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -839,7 +839,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Check indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-exists
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-exists
 	 * @group serverless
 	 *
 	 * @param array{
@@ -884,7 +884,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Check aliases
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-exists-alias
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-exists-alias
 	 * @group serverless
 	 *
 	 * @param array{
@@ -932,7 +932,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Check index templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-exists-index-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-exists-index-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -974,7 +974,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Check existence of index templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-exists-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-exists-template
 	 *
 	 * @param array{
 	 *     name: string|array<string>, // (REQUIRED) The comma separated names of the index templates
@@ -1015,7 +1015,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get the status for a data stream lifecycle
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-explain-data-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-explain-data-lifecycle
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1056,7 +1056,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get field usage stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-field-usage-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-field-usage-stats
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -1099,7 +1099,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Flush data streams or indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-flush
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-flush
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names; use `_all` or empty string for all indices
@@ -1144,7 +1144,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Force a merge
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-forcemerge
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-forcemerge
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names; use `_all` or empty string to perform the operation on all indices
@@ -1191,7 +1191,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1238,7 +1238,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get aliases
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-alias
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-alias
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1290,7 +1290,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data stream lifecycles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-lifecycle
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1332,7 +1332,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data stream lifecycle stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-lifecycle-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-lifecycle-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1368,7 +1368,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data streams
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-stream
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-stream
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1413,7 +1413,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data stream mappings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-stream-mappings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-stream-mappings
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1453,7 +1453,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data stream options
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-stream-options
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-stream-options
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1494,7 +1494,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get data stream settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-data-stream-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-data-stream-settings
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1534,7 +1534,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get mapping definitions
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-mapping
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-mapping
 	 *
 	 * @param array{
 	 *     fields: string|array<string>, // (REQUIRED) A comma-separated list of fields
@@ -1581,7 +1581,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-index-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-index-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1627,7 +1627,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get mapping definitions
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-mapping
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-mapping
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1673,7 +1673,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get the migration reindexing status
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-migration
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-migration
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1713,7 +1713,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-settings
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1768,7 +1768,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get legacy index templates
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-get-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-get-template
 	 *
 	 * @param array{
 	 *     name?: string|array<string>, // The comma separated names of the index templates
@@ -1811,7 +1811,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Reindex legacy backing indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-migrate-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-migrate-reindex
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -1849,7 +1849,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Convert an index alias to a data stream
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-migrate-to-data-stream
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-migrate-to-data-stream
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1890,7 +1890,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update data streams
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-modify-data-stream
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-modify-data-stream
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1929,7 +1929,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Open a closed index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-open
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-open
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma separated list of indices to open
@@ -1973,7 +1973,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Promote a data stream
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-promote-data-stream
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-promote-data-stream
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the data stream
@@ -2012,7 +2012,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create or update an alias
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-alias
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-alias
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2056,7 +2056,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update data stream lifecycles
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-data-lifecycle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-data-lifecycle
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2100,7 +2100,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update data stream mappings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-data-stream-mappings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-data-stream-mappings
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2144,7 +2144,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update data stream options
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-data-stream-options
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-data-stream-options
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2188,7 +2188,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update data stream settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-data-stream-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-data-stream-settings
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2232,7 +2232,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create or update an index template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-index-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-index-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2276,7 +2276,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update field mappings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-mapping
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-mapping
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2323,7 +2323,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Update index settings
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-settings
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-settings
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2375,7 +2375,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create or update a legacy index template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-put-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-put-template
 	 *
 	 * @param array{
 	 *     name: string, // (REQUIRED) The name of the template
@@ -2419,7 +2419,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index recovery information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-recovery
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-recovery
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names; use `_all` or empty string to perform the operation on all indices
@@ -2464,7 +2464,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Refresh an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-refresh
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-refresh
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2508,7 +2508,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Reload search analyzers
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-reload-search-analyzers
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-reload-search-analyzers
 	 *
 	 * @param array{
 	 *     index: string|array<string>, // (REQUIRED) A comma-separated list of index names to reload analyzers for
@@ -2550,7 +2550,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Remove an index block
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-remove-block
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-remove-block
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2595,7 +2595,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Resolve the cluster
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-resolve-cluster
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-resolve-cluster
 	 *
 	 * @param array{
 	 *     name?: string|array<string>, // A comma-separated list of cluster:index names or wildcard expressions
@@ -2640,7 +2640,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Resolve indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-resolve-index
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-resolve-index
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2648,7 +2648,7 @@ class Indices extends AbstractEndpoint
 	 *     expand_wildcards?: string|array<string>, // Type of index that wildcard patterns can match. If the request can target data streams, this argument determines whether wildcard expressions match hidden data streams. Supports comma-separated values, such as `open,hidden`. (DEFAULT: open)
 	 *     ignore_unavailable?: bool, // If `false`, the request returns an error if it targets a concrete (non-wildcarded) index, alias, or data stream that is missing, closed, or otherwise unavailable. If `true`, unavailable concrete targets are silently ignored.
 	 *     allow_no_indices?: bool, // A setting that does two separate checks on the index expression. If `false`, the request returns an error (1) if any wildcard expression (including `_all` and `*`) resolves to zero matching indices or (2) if the complete set of resolved indices, aliases or data streams is empty after all expressions are evaluated. If `true`, index expressions that resolve to no indices are allowed and the request returns an empty result. (DEFAULT: 1)
-	 *     mode?: string|array<string>, // Filter indices by index mode - standard, lookup, time_series, etc. Comma-separated list of IndexMode. Empty means no filter.
+	 *     mode?: string|array<string>, // Filter indices by a comma-separated list of index modes, such as `standard`, `lookup`, or `time_series`. Omit `mode` to disable filtering. When an index-mode filter is applied, remote clusters that do not support it are skipped and listed in the response's `skipped_clusters` field. On Elastic Stack, this behavior starts in 9.7.0.
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
 	 *     human?: bool, // Return human readable values for statistics. (DEFAULT: true)
 	 *     error_trace?: bool, // Include the stack trace of returned errors. (DEFAULT: false)
@@ -2683,7 +2683,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Roll over to a new index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-rollover
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-rollover
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2734,7 +2734,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index segments
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-segments
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-segments
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names; use `_all` or empty string to perform the operation on all indices
@@ -2778,7 +2778,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index shard stores
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-shard-stores
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-shard-stores
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names; use `_all` or empty string to perform the operation on all indices
@@ -2822,7 +2822,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Shrink an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-shrink
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-shrink
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the source index to shrink
@@ -2866,7 +2866,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Simulate an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-simulate-index-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-simulate-index-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2911,7 +2911,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Simulate an index template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-simulate-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-simulate-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2958,7 +2958,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Split an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-split
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-split
 	 *
 	 * @param array{
 	 *     index: string, // (REQUIRED) The name of the source index to split
@@ -3002,7 +3002,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Get index statistics
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-stats
 	 *
 	 * @param array{
 	 *     metric?: string|array<string>, // Limit the information returned the specific metrics.
@@ -3059,7 +3059,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Create or update an alias
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-update-aliases
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-update-aliases
 	 * @group serverless
 	 *
 	 * @param array{
@@ -3100,7 +3100,7 @@ class Indices extends AbstractEndpoint
 	/**
 	 * Validate a query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-indices-validate-query
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-indices-validate-query
 	 * @group serverless
 	 *
 	 * @param array{

@@ -31,7 +31,7 @@ class Project extends AbstractEndpoint
 	/**
 	 * Create or update named project routing expressions
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-create-many-routing
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -71,7 +71,7 @@ class Project extends AbstractEndpoint
 	/**
 	 * Create or update named project routing expression
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-create-routing
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -113,7 +113,7 @@ class Project extends AbstractEndpoint
 	/**
 	 * Delete named project routing expression
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-delete-routing
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -153,7 +153,7 @@ class Project extends AbstractEndpoint
 	/**
 	 * Get named project routing expressions
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-get-many-routing
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -190,7 +190,7 @@ class Project extends AbstractEndpoint
 	/**
 	 * Get named project routing expression
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch#TODO
+	 * @link https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-get-routing
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -230,7 +230,7 @@ class Project extends AbstractEndpoint
 	/**
 	 * Return tags defined for the project
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch-serverless/operation/operation-project-tags
+	 * @link https://www.elastic.co/docs/api/elasticsearch-serverless/operation/operation-project-tags
 	 * @group serverless
 	 *
 	 * @param array{

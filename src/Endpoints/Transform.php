@@ -31,7 +31,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Delete a transform
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-delete-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-delete-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -73,7 +73,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Retrieves transform usage information for transform nodes
 	 *
-	 * @link https://www.elastic.co/guide/en/elasticsearch/reference/current/get-transform-node-stats.html
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-get-node-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -109,7 +109,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Get transforms
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-get-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-get-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -154,7 +154,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Get transform stats
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-get-transform-stats
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-get-transform-stats
 	 * @group serverless
 	 *
 	 * @param array{
@@ -198,7 +198,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Preview a transform
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-preview-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-preview-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -242,7 +242,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Create a transform
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-put-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-put-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -285,7 +285,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Reset a transform
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-reset-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-reset-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -326,7 +326,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Schedule a transform to start now
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-schedule-now-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-schedule-now-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -368,7 +368,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Set upgrade_mode for transform indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-set-upgrade-mode
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-set-upgrade-mode
 	 *
 	 * @param array{
 	 *     enabled?: bool, // When `true`, it enables `upgrade_mode` which temporarily halts all transform tasks and prohibits new transform tasks from starting.
@@ -405,7 +405,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Start a transform
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-start-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-start-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -447,7 +447,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Stop transforms
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-stop-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-stop-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -491,7 +491,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Update a transform
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-update-transform
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-update-transform
 	 * @group serverless
 	 *
 	 * @param array{
@@ -534,7 +534,7 @@ class Transform extends AbstractEndpoint
 	/**
 	 * Upgrade all transforms
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-transform-upgrade-transforms
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-transform-upgrade-transforms
 	 *
 	 * @param array{
 	 *     dry_run?: bool, // When true, the request checks for updates but does not run them.

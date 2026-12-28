@@ -31,7 +31,7 @@ class Logstash extends AbstractEndpoint
 	/**
 	 * Delete a Logstash pipeline
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-logstash-delete-pipeline
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-logstash-delete-pipeline
 	 * @group serverless
 	 *
 	 * @param array{
@@ -70,7 +70,7 @@ class Logstash extends AbstractEndpoint
 	/**
 	 * Get Logstash pipelines
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-logstash-get-pipeline
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-logstash-get-pipeline
 	 * @group serverless
 	 *
 	 * @param array{
@@ -111,7 +111,7 @@ class Logstash extends AbstractEndpoint
 	/**
 	 * Create or update a Logstash pipeline
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-logstash-put-pipeline
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-logstash-put-pipeline
 	 * @group serverless
 	 *
 	 * @param array{

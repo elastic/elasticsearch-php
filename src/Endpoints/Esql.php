@@ -31,7 +31,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Run an async ES|QL query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-async-query
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-async-query
 	 * @group serverless
 	 *
 	 * @param array{
@@ -74,7 +74,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Delete an async ES|QL query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-async-query-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-async-query-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -113,7 +113,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Get async ES|QL query results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-async-query-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-async-query-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -156,7 +156,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Stop async ES|QL query
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-async-query-stop
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-async-query-stop
 	 * @group serverless
 	 *
 	 * @param array{
@@ -196,7 +196,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Close one or more ES|QL data sources so that queries stop reading their datasets (for example for cost control).
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-data-source-close
+	 * @link https://www.elastic.co/docs/reference/query-languages/esql/esql-data-federation-manage-data-sources#close-or-open-a-data-source
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -236,7 +236,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Close one or more ES|QL datasets so that queries stop reading them (for example for cost control).
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-dataset-close
+	 * @link https://www.elastic.co/docs/reference/query-languages/esql/esql-data-federation-manage-datasets-api#close-or-open-a-dataset
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -276,7 +276,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Delete one or more ES|QL data sources. Fails with 409 if any dataset references them.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-data-source-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-delete-data-source
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -317,7 +317,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Delete one or more ES|QL datasets.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-dataset-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-delete-dataset
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -358,7 +358,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Delete a non-materialized VIEW for ESQL.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-view-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-delete-view
 	 * @group serverless
 	 *
 	 * @param array{
@@ -398,7 +398,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Get one or more ES|QL data sources. Secret setting values are returned masked.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-data-source-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-get-data-source
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -441,7 +441,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Get one or more ES|QL datasets.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-dataset-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-get-dataset
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -484,7 +484,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Get a specific running ES|QL query information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-get-query
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-get-query
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -525,7 +525,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Get a non-materialized VIEW for ESQL.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-view-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-get-view
 	 * @group serverless
 	 *
 	 * @param array{
@@ -567,7 +567,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Get running ES|QL queries information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-list-queries
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-list-queries
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -605,7 +605,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Open one or more closed ES|QL data sources so that queries can read their datasets again.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-data-source-open
+	 * @link https://www.elastic.co/docs/reference/query-languages/esql/esql-data-federation-manage-data-sources#close-or-open-a-data-source
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -645,7 +645,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Open one or more closed ES|QL datasets so that queries can read them again.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-dataset-open
+	 * @link https://www.elastic.co/docs/reference/query-languages/esql/esql-data-federation-manage-datasets-api#close-or-open-a-dataset
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{
@@ -685,7 +685,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Creates or replaces an ES|QL data source.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-data-source-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-put-data-source
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -727,7 +727,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Creates or replaces an ES|QL dataset referencing a parent data source.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-dataset-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-put-dataset
 	 * @group serverless
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
@@ -769,7 +769,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Creates a non-materialized VIEW for ESQL.
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-esql-view-put
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-esql-put-view
 	 * @group serverless
 	 *
 	 * @param array{
@@ -811,7 +811,7 @@ class Esql extends AbstractEndpoint
 	/**
 	 * Run an ES|QL query
 	 *
-	 * @link https://www.elastic.co/docs/explore-analyze/query-filter/languages/esql-rest
+	 * @link https://www.elastic.co/docs/reference/query-languages/esql/esql-rest
 	 * @group serverless
 	 *
 	 * @param array{

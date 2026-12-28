@@ -31,7 +31,7 @@ class DanglingIndices extends AbstractEndpoint
 	/**
 	 * Delete a dangling index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-dangling-indices-delete-dangling-index
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-dangling-indices-delete-dangling-index
 	 *
 	 * @param array{
 	 *     index_uuid: string, // (REQUIRED) The UUID of the dangling index
@@ -72,7 +72,7 @@ class DanglingIndices extends AbstractEndpoint
 	/**
 	 * Import a dangling index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-dangling-indices-import-dangling-index
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-dangling-indices-import-dangling-index
 	 *
 	 * @param array{
 	 *     index_uuid: string, // (REQUIRED) The UUID of the dangling index
@@ -113,7 +113,7 @@ class DanglingIndices extends AbstractEndpoint
 	/**
 	 * Get the dangling indices
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-dangling-indices-list-dangling-indices
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-dangling-indices-list-dangling-indices
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)

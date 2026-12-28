@@ -31,7 +31,7 @@ class Features extends AbstractEndpoint
 	/**
 	 * Get the features
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-features-get-features
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-features-get-features
 	 *
 	 * @param array{
 	 *     master_timeout?: int|string, // Period to wait for a connection to the master node. (DEFAULT: 30s)
@@ -67,7 +67,7 @@ class Features extends AbstractEndpoint
 	/**
 	 * Reset the features
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-features-reset-features
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-features-reset-features
 	 * @internal This API is EXPERIMENTAL and may be changed or removed completely in a future release
 	 *
 	 * @param array{

@@ -31,7 +31,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Bulk index or delete documents
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-bulk
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-bulk
 	 * @group serverless
 	 *
 	 * @param array{
@@ -91,7 +91,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Clear a scrolling search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-clear-scroll
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-clear-scroll
 	 * @group serverless
 	 *
 	 * @param array{
@@ -134,7 +134,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Close a point in time
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-open-point-in-time
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-open-point-in-time
 	 * @group serverless
 	 *
 	 * @param array{
@@ -173,7 +173,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Count search results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-count
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-count
 	 * @group serverless
 	 *
 	 * @param array{
@@ -235,7 +235,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Create a new document in the index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-create
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-create
 	 * @group serverless
 	 *
 	 * @param array{
@@ -292,7 +292,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Delete a document
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-delete
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-delete
 	 * @group serverless
 	 *
 	 * @param array{
@@ -345,7 +345,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Delete documents
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-delete-by-query
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-delete-by-query
 	 * @group serverless
 	 *
 	 * @param array{
@@ -420,7 +420,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Throttle a delete by query operation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-delete-by-query-rethrottle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-delete-by-query-rethrottle
 	 *
 	 * @param array{
 	 *     task_id: string, // (REQUIRED) The task id to rethrottle
@@ -459,7 +459,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Delete a script or search template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-delete-script
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-delete-script
 	 * @group serverless
 	 *
 	 * @param array{
@@ -500,7 +500,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Check a document
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -555,7 +555,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Check for a document source
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -604,7 +604,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Explain a document match result
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-explain
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-explain
 	 * @group serverless
 	 *
 	 * @param array{
@@ -663,7 +663,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get the field capabilities
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-field-caps
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-field-caps
 	 * @group serverless
 	 *
 	 * @param array{
@@ -714,7 +714,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get a document by its ID
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -771,7 +771,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get a script or search template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get-script
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get-script
 	 * @group serverless
 	 *
 	 * @param array{
@@ -811,7 +811,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get script contexts
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get-script-context
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get-script-context
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -846,7 +846,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get script languages
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get-script-languages
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get-script-languages
 	 *
 	 * @param array{
 	 *     pretty?: bool, // Pretty format the returned JSON response. (DEFAULT: false)
@@ -881,7 +881,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get a document's source
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get
 	 * @group serverless
 	 *
 	 * @param array{
@@ -930,7 +930,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get the cluster health
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-health-report
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-health-report
 	 *
 	 * @param array{
 	 *     feature?: string|array<string>, // Comma-separated list of cluster features, as returned by the top-level health report API.
@@ -973,7 +973,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Create or update a document in an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-create
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-create
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1039,7 +1039,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get cluster info
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-info
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-info
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1120,7 +1120,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get multiple documents
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-mget
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-mget
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1177,7 +1177,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Run multiple searches
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-msearch
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-msearch
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1235,7 +1235,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Run multiple templated searches
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-msearch-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-msearch-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1285,7 +1285,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get multiple term vectors
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-mtermvectors
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-mtermvectors
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1344,7 +1344,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Open a point in time
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-open-point-in-time
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-open-point-in-time
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1393,7 +1393,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Ping the cluster
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/group/endpoint-cluster
+	 * @link https://www.elastic.co/docs/api/elasticsearch/group/endpoint-cluster
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1429,7 +1429,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Create or update a script or search template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-put-script
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-put-script
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1477,7 +1477,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Evaluate ranked search results
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-rank-eval
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-rank-eval
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1525,7 +1525,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Reindex documents
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-reindex
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1573,7 +1573,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Cancel a reindex operation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-cancel-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-cancel-reindex
 	 *
 	 * @param array{
 	 *     task_id: string, // (REQUIRED) Cancel the reindex operation with specified id
@@ -1612,7 +1612,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get information for a reindex operation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-get-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-get-reindex
 	 *
 	 * @param array{
 	 *     task_id: string, // (REQUIRED) Return the reindex operation with specified id
@@ -1652,7 +1652,7 @@ trait ClientEndpointsTrait
 	/**
 	 * List all running reindex operations
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-list-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-list-reindex
 	 *
 	 * @param array{
 	 *     detailed?: bool, // Return detailed reindex information (default: false)
@@ -1688,7 +1688,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Throttle a reindex operation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-reindex
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-reindex
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1728,7 +1728,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Render a search template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-render-search-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-render-search-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1812,7 +1812,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Run a scrolling search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-scroll
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-scroll
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1857,7 +1857,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Run a search
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search
 	 * @group serverless
 	 *
 	 * @param array{
@@ -1949,7 +1949,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Search a vector tile
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-mvt
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-mvt
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2002,7 +2002,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get the search shards
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-shards
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-shards
 	 *
 	 * @param array{
 	 *     index?: string|array<string>, // A comma-separated list of index names to search; use `_all` or empty string to perform the operation on all indices
@@ -2049,7 +2049,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Run a search with a search template
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-search-template
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-search-template
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2110,7 +2110,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get terms in an index
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-terms-enum
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-terms-enum
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2151,7 +2151,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Get term vector information
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-termvectors
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-termvectors
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2215,7 +2215,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Update a document
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-update
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-update
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2275,7 +2275,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Update documents
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-update-by-query
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-update-by-query
 	 * @group serverless
 	 *
 	 * @param array{
@@ -2352,7 +2352,7 @@ trait ClientEndpointsTrait
 	/**
 	 * Throttle an update by query operation
 	 *
-	 * @link https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-update-by-query-rethrottle
+	 * @link https://www.elastic.co/docs/api/elasticsearch/operation/operation-update-by-query-rethrottle
 	 *
 	 * @param array{
 	 *     task_id: string, // (REQUIRED) The task id to rethrottle
